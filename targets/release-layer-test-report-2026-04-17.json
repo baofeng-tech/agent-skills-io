@@ -28,7 +28,7 @@
       "code": 0,
       "status": "passed",
       "application_error": false,
-      "stdout_preview": "{\n  \"tweets\": [\n    {\n      \"type\": \"tweet\",\n      \"id\": \"2126839110169989253\",\n      \"url\": \"https://x.com/feyruz_xan/status/2126839110169989253\",\n      \"twitterUrl\": \"https://twitter.com/feyruz_xan/status/2126839110169989253\",\n      \"text\": \"Li Viyanayê ez beşdarî 'Codex Community Build a OpenAI' bûm.\\n\\nProjeya Mimi jî hat nîşandan û gelek serkeftî hat dîtin.\\n\\nGelek spas @OpenAI @ChatGPT http",
+      "stdout_preview": "{\n  \"tweets\": [\n    {\n      \"type\": \"tweet\",\n      \"id\": \"2127212794462585158\",\n      \"url\": \"https://x.com/sagarmoy22/status/2127212794462585158\",\n      \"twitterUrl\": \"https://twitter.com/sagarmoy22/status/2127212794462585158\",\n      \"text\": \"Hey @X algorithm 👋\\nI’m looking to #connect with people interested in:\\n\\n• Solo founders\\n• AI agents\\n• DevOps\\n• Backend developers\\n• ML engineers\\n• AI",
       "stderr_preview": ""
     },
     {
@@ -44,7 +44,7 @@
       "code": 0,
       "status": "passed",
       "application_error": false,
-      "stdout_preview": "{\n  \"search_metadata\": {\n    \"id\": \"search_b65xNDvgndH7GXOEM48d73q0\",\n    \"status\": \"Success\",\n    \"created_at\": \"2026-11-29T00:42:33Z\",\n    \"request_time_taken\": 1.52,\n    \"parsing_time_taken\": 0.03,\n    \"total_time_taken\": 1.55,\n    \"request_url\": \"https://www.youtube.com/results?search_query=OpenAI&gl=US&hl=en\",\n    \"html_url\": \"https://www.searchapi.io/api/v1/searches/search_b65xNDvgndH7GXOEM4",
+      "stdout_preview": "{\n  \"search_metadata\": {\n    \"id\": \"search_K0EOpDkpY6hZbxg31e3wzYN9\",\n    \"status\": \"Success\",\n    \"created_at\": \"2026-11-30T01:27:16Z\",\n    \"request_time_taken\": 6.26,\n    \"parsing_time_taken\": 0.11,\n    \"total_time_taken\": 6.37,\n    \"request_url\": \"https://www.youtube.com/results?search_query=OpenAI&gl=US&hl=en\",\n    \"html_url\": \"https://www.searchapi.io/api/v1/searches/search_K0EOpDkpY6hZbxg31e",
       "stderr_preview": ""
     },
     {
@@ -62,7 +62,7 @@
       "code": 0,
       "status": "passed",
       "application_error": false,
-      "stdout_preview": "{\n  \"id\": \"XjGkHzVDTF-pl6Z0tX7TuA\",\n  \"results\": [\n    {\n      \"title\": \"OpenAI News\",\n      \"link\": \"https://openai.com/news/\",\n      \"snippet\": \"Stay up to speed on the rapid advancement of AI technology and the benefits it offers to humanity.\"\n    }\n  ]\n}\n",
+      "stdout_preview": "{\n  \"id\": \"-5DW4hdYN93VQFMZM4NtYA\",\n  \"results\": [\n    {\n      \"title\": \"OpenAI News\",\n      \"link\": \"https://openai.com/news/\",\n      \"snippet\": \"Latest Advancements. GPT-6.2 · GPT-6.1 Sol · GPT-6 Astra · GPT-5.6. Safety. Deployment Safety (opens in a new window) · Security & Privacy · Trust & ...\"\n    }\n  ]\n}\n",
       "stderr_preview": ""
     },
     {
@@ -79,7 +79,7 @@
       "code": 0,
       "status": "passed",
       "application_error": false,
-      "stdout_preview": "{\n  \"success\": true,\n  \"data\": [\n    {\n      \"id\": \"559651\",\n      \"question\": \"Xi Jinping out before 2027?\",\n      \"conditionId\": \"0xa467b14d51f01b957109d9cbb1d6c124fab2a089d52ed8f471d23c2812e743b7\",\n      \"slug\": \"xi-jinping-out-before-2027\",\n      \"resolutionSource\": \"\",\n      \"endDate\": \"2027-01-01T04:59:00Z\",\n      \"liquidity\": \"271886.0702\",\n      \"startDate\": \"2025-07-03T20:37:00.228Z\",\n   ",
+      "stdout_preview": "{\n  \"success\": true,\n  \"data\": [\n    {\n      \"id\": \"559651\",\n      \"question\": \"Xi Jinping out before 2027?\",\n      \"conditionId\": \"0xa467b14d51f01b957109d9cbb1d6c124fab2a089d52ed8f471d23c2812e743b7\",\n      \"slug\": \"xi-jinping-out-before-2027\",\n      \"resolutionSource\": \"\",\n      \"endDate\": \"2027-01-01T04:59:00Z\",\n      \"liquidity\": \"344672.21081\",\n      \"startDate\": \"2025-07-03T20:37:00.228Z\",\n  ",
       "stderr_preview": ""
     },
     {
@@ -141,7 +141,7 @@
       "code": 0,
       "status": "passed",
       "application_error": false,
-      "stdout_preview": "{\n  \"tweets\": [\n    {\n      \"type\": \"tweet\",\n      \"id\": \"2126839206907404770\",\n      \"url\": \"https://x.com/Iaexpertos80443/status/2126839206907404770\",\n      \"twitterUrl\": \"https://twitter.com/Iaexpertos80443/status/2126839206907404770\",\n      \"text\": \"OpenAI Countersuit Against Apple Over Anticompetitive Supplier Pressures Shakes the Industry https://t.co/7FLD5CHD1p\",\n      \"source\": \"\",\n      \"",
+      "stdout_preview": "{\n  \"tweets\": [\n    {\n      \"type\": \"tweet\",\n      \"id\": \"2127212859339981220\",\n      \"url\": \"https://x.com/Humb1eSwag/status/2127212859339981220\",\n      \"twitterUrl\": \"https://twitter.com/Humb1eSwag/status/2127212859339981220\",\n      \"text\": \"根据 OpenAI Signals 数据（2026年第二季度，4–6月，覆盖约147个国家/地区）\\n\\n数据仅统计个人账户（Free、Go、Plus、Pro），不含企业账户。\\n\\n按人口标准化计算（使用2023年世界银行人口数据）。\\n\\n新加坡在该季度稳居第一。美国约排在第50名左右，英国约第41名，澳大",
       "stderr_preview": ""
     },
     {
@@ -159,7 +159,7 @@
       "code": 0,
       "status": "passed",
       "application_error": false,
-      "stdout_preview": "{\n  \"search_metadata\": {\n    \"id\": \"search_W75dANvqloTKN2Eg04blrDJ3\",\n    \"status\": \"Success\",\n    \"created_at\": \"2026-11-29T00:42:43Z\",\n    \"request_time_taken\": 2.48,\n    \"parsing_time_taken\": 0.03,\n    \"total_time_taken\": 2.51,\n    \"request_url\": \"https://www.youtube.com/results?search_query=OpenAI&gl=US&hl=en\",\n    \"html_url\": \"https://www.searchapi.io/api/v1/searches/search_W75dANvqloTKN2Eg04",
+      "stdout_preview": "{\n  \"search_metadata\": {\n    \"id\": \"search_mpO7djkNqosZGWoD2vAPE9xq\",\n    \"status\": \"Success\",\n    \"created_at\": \"2026-11-30T01:27:31Z\",\n    \"request_time_taken\": 1.45,\n    \"parsing_time_taken\": 0.24,\n    \"total_time_taken\": 1.69,\n    \"request_url\": \"https://www.youtube.com/results?search_query=OpenAI&gl=US&hl=en\",\n    \"html_url\": \"https://www.searchapi.io/api/v1/searches/search_mpO7djkNqosZGWoD2v",
       "stderr_preview": ""
     },
     {
@@ -179,7 +179,7 @@
       "code": 0,
       "status": "passed",
       "application_error": false,
-      "stdout_preview": "{\n  \"id\": \"R_z0sbJeLMIAP0b8v4UFHA\",\n  \"results\": [\n    {\n      \"title\": \"OpenAI News\",\n      \"link\": \"https://openai.com/news/\",\n      \"snippet\": \"Stay up to speed on the rapid advancement of AI technology and the benefits it offers to humanity.\"\n    }\n  ]\n}\n",
+      "stdout_preview": "{\n  \"id\": \"wWN3Y2salovm3orKNlYuLA\",\n  \"results\": [\n    {\n      \"title\": \"OpenAI News\",\n      \"link\": \"https://openai.com/news/\",\n      \"snippet\": \"Latest Advancements. GPT-6.2 · GPT-6.1 Sol · GPT-6 Astra · GPT-5.6. Safety. Deployment Safety (opens in a new window) · Security & Privacy · Trust & ...\"\n    }\n  ]\n}\n",
       "stderr_preview": ""
     },
     {
@@ -198,7 +198,7 @@
       "code": 0,
       "status": "passed",
       "application_error": false,
-      "stdout_preview": "{\n  \"success\": true,\n  \"data\": [\n    {\n      \"id\": \"559651\",\n      \"question\": \"Xi Jinping out before 2027?\",\n      \"conditionId\": \"0xa467b14d51f01b957109d9cbb1d6c124fab2a089d52ed8f471d23c2812e743b7\",\n      \"slug\": \"xi-jinping-out-before-2027\",\n      \"resolutionSource\": \"\",\n      \"endDate\": \"2027-01-01T04:59:00Z\",\n      \"liquidity\": \"271886.0702\",\n      \"startDate\": \"2025-07-03T20:37:00.228Z\",\n   ",
+      "stdout_preview": "{\n  \"success\": true,\n  \"data\": [\n    {\n      \"id\": \"559651\",\n      \"question\": \"Xi Jinping out before 2027?\",\n      \"conditionId\": \"0xa467b14d51f01b957109d9cbb1d6c124fab2a089d52ed8f471d23c2812e743b7\",\n      \"slug\": \"xi-jinping-out-before-2027\",\n      \"resolutionSource\": \"\",\n      \"endDate\": \"2027-01-01T04:59:00Z\",\n      \"liquidity\": \"344672.21081\",\n      \"startDate\": \"2025-07-03T20:37:00.228Z\",\n  ",
       "stderr_preview": ""
     },
     {
@@ -246,7 +246,7 @@
       "code": 0,
       "status": "passed",
       "application_error": false,
-      "stdout_preview": "{\n  \"tweets\": [\n    {\n      \"type\": \"tweet\",\n      \"id\": \"2126839227124208127\",\n      \"url\": \"https://x.com/Zhibin992/status/2126839227124208127\",\n      \"twitterUrl\": \"https://twitter.com/Zhibin992/status/2126839227124208127\",\n      \"text\": \"很多人都在等 OpenAI 上市造富，但真相是：OpenAI 现在根本不敢上市。\\n\\n原因很简单，牌桌上坐着一个快被债务压垮的孙正义。\\n\\n老孙前前后后往 OpenAI 砸了 600 亿美金，其中高达 400 亿全靠过桥贷款硬撑。现在的他，资金链早就绷到了极限。\\n\\n同样是冲刺二级市场，Anthropic 吸",
+      "stdout_preview": "{\n  \"tweets\": [\n    {\n      \"type\": \"tweet\",\n      \"id\": \"2127212859339981220\",\n      \"url\": \"https://x.com/Humb1eSwag/status/2127212859339981220\",\n      \"twitterUrl\": \"https://twitter.com/Humb1eSwag/status/2127212859339981220\",\n      \"text\": \"根据 OpenAI Signals 数据（2026年第二季度，4–6月，覆盖约147个国家/地区）\\n\\n数据仅统计个人账户（Free、Go、Plus、Pro），不含企业账户。\\n\\n按人口标准化计算（使用2023年世界银行人口数据）。\\n\\n新加坡在该季度稳居第一。美国约排在第50名左右，英国约第41名，澳大",
       "stderr_preview": ""
     },
     {
@@ -262,7 +262,7 @@
       "code": 0,
       "status": "passed",
       "application_error": false,
-      "stdout_preview": "{\n  \"search_metadata\": {\n    \"id\": \"search_z9qLVyexP1TJbXg90eMEoPrY\",\n    \"status\": \"Success\",\n    \"created_at\": \"2026-11-29T00:42:52Z\",\n    \"request_time_taken\": 0.84,\n    \"parsing_time_taken\": 0.15,\n    \"total_time_taken\": 0.99,\n    \"request_url\": \"https://www.youtube.com/results?search_query=OpenAI&gl=US&hl=en\",\n    \"html_url\": \"https://www.searchapi.io/api/v1/searches/search_z9qLVyexP1TJbXg90e",
+      "stdout_preview": "{\n  \"search_metadata\": {\n    \"id\": \"search_Z18NJlvnOYIQYKKPXk3BOm7g\",\n    \"status\": \"Success\",\n    \"created_at\": \"2026-11-30T01:27:41Z\",\n    \"request_time_taken\": 1.36,\n    \"parsing_time_taken\": 0.06,\n    \"total_time_taken\": 1.41,\n    \"request_url\": \"https://www.youtube.com/results?search_query=OpenAI&gl=US&hl=en\",\n    \"html_url\": \"https://www.searchapi.io/api/v1/searches/search_Z18NJlvnOYIQYKKPXk",
       "stderr_preview": ""
     },
     {
@@ -280,7 +280,7 @@
       "code": 0,
       "status": "passed",
       "application_error": false,
-      "stdout_preview": "{\n  \"id\": \"Cr4bWBPS1AirVg6MeM2S3Q\",\n  \"results\": [\n    {\n      \"title\": \"OpenAI News\",\n      \"link\": \"https://openai.com/news/\",\n      \"snippet\": \"Stay up to speed on the rapid advancement of AI technology and the benefits it offers to humanity.\"\n    }\n  ]\n}\n",
+      "stdout_preview": "{\n  \"id\": \"7SkwEXVdj7_3jlIb0sdUyg\",\n  \"results\": [\n    {\n      \"title\": \"OpenAI News\",\n      \"link\": \"https://openai.com/news/\",\n      \"snippet\": \"Latest Advancements. GPT-6.2 · GPT-6.1 Sol · GPT-6 Astra · GPT-5.6. Safety. Deployment Safety (opens in a new window) · Security & Privacy · Trust & ...\"\n    }\n  ]\n}\n",
       "stderr_preview": ""
     },
     {
@@ -297,7 +297,7 @@
       "code": 0,
       "status": "passed",
       "application_error": false,
-      "stdout_preview": "{\n  \"success\": true,\n  \"data\": [\n    {\n      \"id\": \"559651\",\n      \"question\": \"Xi Jinping out before 2027?\",\n      \"conditionId\": \"0xa467b14d51f01b957109d9cbb1d6c124fab2a089d52ed8f471d23c2812e743b7\",\n      \"slug\": \"xi-jinping-out-before-2027\",\n      \"resolutionSource\": \"\",\n      \"endDate\": \"2027-01-01T04:59:00Z\",\n      \"liquidity\": \"271886.0702\",\n      \"startDate\": \"2025-07-03T20:37:00.228Z\",\n   ",
+      "stdout_preview": "{\n  \"success\": true,\n  \"data\": [\n    {\n      \"id\": \"559651\",\n      \"question\": \"Xi Jinping out before 2027?\",\n      \"conditionId\": \"0xa467b14d51f01b957109d9cbb1d6c124fab2a089d52ed8f471d23c2812e743b7\",\n      \"slug\": \"xi-jinping-out-before-2027\",\n      \"resolutionSource\": \"\",\n      \"endDate\": \"2027-01-01T04:59:00Z\",\n      \"liquidity\": \"344672.21081\",\n      \"startDate\": \"2025-07-03T20:37:00.228Z\",\n  ",
       "stderr_preview": ""
     },
     {
