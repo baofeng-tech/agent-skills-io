@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T09:08:06.274251+00:00",
+  "generated_at": "2026-12-02T15:43:50.996999+00:00",
   "summary": {
     "total": 120,
     "suspicious": 19,
@@ -227,23 +227,25 @@
       "version": "1.0.3",
       "detail_url": "https://clawhub.ai/plugins/aisa-tavily-search-plugin",
       "resolved_slug": "aisa-tavily-search-plugin",
-      "page_found": true,
+      "page_found": false,
       "fetch_mode": "http",
-      "scan_status": "pending",
+      "scan_status": "unresolved",
       "virus_total": null,
       "virus_total_report_url": null,
-      "clawscan_verdict": "clean",
+      "clawscan_verdict": null,
       "clawscan_confidence": null,
-      "openclaw_verdict": "clean",
+      "openclaw_verdict": null,
       "openclaw_confidence": null,
-      "static_analysis_status": "clean",
+      "static_analysis_status": null,
       "static_analysis_summary": null,
-      "publisher_handle": "Convex",
+      "publisher_handle": null,
       "suspicious": false,
-      "suspicious_reason": "This skill appears to do what it claims: it uses an AISA API key to send search and extraction requests to AIsa's API.",
+      "suspicious_reason": null,
       "pending": true,
-      "warnings": [],
-      "checked_at": "2026-12-01T09:07:24.235773+00:00"
+      "warnings": [
+        "HTTP 404 while fetching detail page. Render fallback failed: No module named 'playwright'"
+      ],
+      "checked_at": "2026-12-02T15:43:43.546625+00:00"
     },
     {
       "key": "plugin:aisa-twitter-api-command-center-plugin",
@@ -253,23 +255,25 @@
       "version": "1.0.3",
       "detail_url": "https://clawhub.ai/plugins/aisa-twitter-api-command-center-aisa-api-plugin",
       "resolved_slug": "aisa-twitter-api-command-center-aisa-api-plugin",
-      "page_found": true,
+      "page_found": false,
       "fetch_mode": "http",
-      "scan_status": "pending",
+      "scan_status": "unresolved",
       "virus_total": null,
       "virus_total_report_url": null,
-      "clawscan_verdict": "clean",
+      "clawscan_verdict": null,
       "clawscan_confidence": null,
-      "openclaw_verdict": "clean",
+      "openclaw_verdict": null,
       "openclaw_confidence": null,
-      "static_analysis_status": "clean",
+      "static_analysis_status": null,
       "static_analysis_summary": null,
-      "publisher_handle": "Convex",
+      "publisher_handle": null,
       "suspicious": false,
-      "suspicious_reason": "This skill appears to do what it claims—use an AIsa API key and Python scripts for Twitter/X research and posting—though its registry requirement summary under-reports the API key and Python dependency.",
+      "suspicious_reason": null,
       "pending": true,
-      "warnings": [],
-      "checked_at": "2026-12-01T09:07:35.655319+00:00"
+      "warnings": [
+        "HTTP 404 while fetching detail page. Render fallback failed: No module named 'playwright'"
+      ],
+      "checked_at": "2026-12-02T15:43:43.774393+00:00"
     },
     {
       "key": "plugin:aisa-twitter-api-plugin",
@@ -435,23 +439,25 @@
       "version": "1.0.6",
       "detail_url": "https://clawhub.ai/plugins/aisa-twitter-research-engage-relay-aisa-api-plugin",
       "resolved_slug": "aisa-twitter-research-engage-relay-aisa-api-plugin",
-      "page_found": true,
+      "page_found": false,
       "fetch_mode": "http",
-      "scan_status": "pending",
+      "scan_status": "unresolved",
       "virus_total": null,
       "virus_total_report_url": null,
-      "clawscan_verdict": "clean",
+      "clawscan_verdict": null,
       "clawscan_confidence": null,
-      "openclaw_verdict": "clean",
+      "openclaw_verdict": null,
       "openclaw_confidence": null,
-      "static_analysis_status": "clean",
+      "static_analysis_status": null,
       "static_analysis_summary": null,
-      "publisher_handle": "Convex",
+      "publisher_handle": null,
       "suspicious": false,
-      "suspicious_reason": "This appears to be what it claims: a Twitter/X relay skill that uses an AIsa API key, though installing it means trusting AIsa with Twitter engagement, posting, and any attached media you send.",
+      "suspicious_reason": null,
       "pending": true,
-      "warnings": [],
-      "checked_at": "2026-12-01T09:07:47.570564+00:00"
+      "warnings": [
+        "HTTP 404 while fetching detail page. Render fallback failed: No module named 'playwright'"
+      ],
+      "checked_at": "2026-12-02T15:43:43.989727+00:00"
     },
     {
       "key": "plugin:aisa-youtube-search-plugin",
@@ -1529,23 +1535,25 @@
       "version": "1.0.3",
       "detail_url": "https://clawhub.ai/plugins/twitter-post-aisa-plugin",
       "resolved_slug": "twitter-post-aisa-plugin",
-      "page_found": true,
+      "page_found": false,
       "fetch_mode": "http",
-      "scan_status": "pending",
+      "scan_status": "unresolved",
       "virus_total": null,
       "virus_total_report_url": null,
-      "clawscan_verdict": "clean",
+      "clawscan_verdict": null,
       "clawscan_confidence": null,
-      "openclaw_verdict": "clean",
+      "openclaw_verdict": null,
       "openclaw_confidence": null,
-      "static_analysis_status": "clean",
+      "static_analysis_status": null,
       "static_analysis_summary": null,
-      "publisher_handle": "Convex",
+      "publisher_handle": null,
       "suspicious": false,
-      "suspicious_reason": "This appears to be a Twitter/X posting and engagement skill that uses one AIsa API key and the documented AIsa API endpoint, with no unrelated credential requests or install steps visible.",
+      "suspicious_reason": null,
       "pending": true,
-      "warnings": [],
-      "checked_at": "2026-12-01T09:07:59.289501+00:00"
+      "warnings": [
+        "HTTP 404 while fetching detail page. Render fallback failed: No module named 'playwright'"
+      ],
+      "checked_at": "2026-12-02T15:43:44.237214+00:00"
     },
     {
       "key": "plugin:us-stock-analyst-plugin",
@@ -1935,7 +1943,7 @@
       "suspicious_reason": "Run web, multi-source, or last-30-days research through AIsa. Use when: the user needs search, synthesis, competitor scans, or trend discovery. Supports rese...",
       "pending": true,
       "warnings": [],
-      "checked_at": "2026-12-01T09:08:00.450573+00:00"
+      "checked_at": "2026-12-02T15:43:45.526852+00:00"
     },
     {
       "key": "skill:aisa-twitter",
@@ -1987,7 +1995,7 @@
       "suspicious_reason": "The skill is a disclosed Twitter/X relay, but it needs review because its posting/OAuth client prints the AIsa API key and can upload caller-selected local media files.",
       "pending": false,
       "warnings": [],
-      "checked_at": "2026-12-01T09:08:02.047403+00:00"
+      "checked_at": "2026-12-02T15:43:47.165095+00:00"
     },
     {
       "key": "skill:aisa-twitter-research-engage",
@@ -2039,7 +2047,7 @@
       "suspicious_reason": "The skill is mostly coherent for Twitter/X research, posting, and engagement, but it exposes the AIsa API key in command output and can upload arbitrary readable local media paths through a third-party relay.",
       "pending": false,
       "warnings": [],
-      "checked_at": "2026-12-01T09:08:04.230155+00:00"
+      "checked_at": "2026-12-02T15:43:48.945213+00:00"
     },
     {
       "key": "skill:cn-llm",
@@ -2977,7 +2985,7 @@
       "suspicious_reason": "The skill mostly matches its Twitter/X engagement purpose, but it exposes the full AISA API key in normal command output, which users should review before installing.",
       "pending": false,
       "warnings": [],
-      "checked_at": "2026-12-01T09:08:06.270497+00:00"
+      "checked_at": "2026-12-02T15:43:50.991205+00:00"
     },
     {
       "key": "skill:us-stock-analyst",

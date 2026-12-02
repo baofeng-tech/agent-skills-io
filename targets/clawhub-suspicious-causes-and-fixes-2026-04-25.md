@@ -134,11 +134,11 @@
 
 ### 当前高频规则
 
-- `metadata_env_mismatch`: `2`
-- `oauth_upload_side_effects`: `10`
+- `metadata_env_mismatch`: `1`
+- `oauth_upload_side_effects`: `7`
 - `pending_scan`: `8`
-- `platform_trust_gap`: `13`
-- `relay_trust_surface`: `9`
+- `platform_trust_gap`: `12`
+- `relay_trust_surface`: `8`
 
 ### 当前重点对象
 
