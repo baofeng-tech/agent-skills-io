@@ -28,7 +28,7 @@
       "code": 0,
       "status": "passed",
       "application_error": false,
-      "stdout_preview": "{\n  \"tweets\": [\n    {\n      \"type\": \"tweet\",\n      \"id\": \"2128152538411368824\",\n      \"url\": \"https://x.com/vasio01/status/2128152538411368824\",\n      \"twitterUrl\": \"https://twitter.com/vasio01/status/2128152538411368824\",\n      \"text\": \"@OpenAI finaly\",\n      \"source\": \"\",\n      \"retweetCount\": 0,\n      \"replyCount\": 0,\n      \"likeCount\": 0,\n      \"quoteCount\": 0,\n      \"viewCount\": 0,\n      \"cre",
+      "stdout_preview": "{\n  \"tweets\": [\n    {\n      \"type\": \"tweet\",\n      \"id\": \"2128583552824693039\",\n      \"url\": \"https://x.com/_TK_YM_/status/2128583552824693039\",\n      \"twitterUrl\": \"https://twitter.com/_TK_YM_/status/2128583552824693039\",\n      \"text\": \"OpenAI Foundationが「Frontier for All」に1億ドルを拠出した\\n非営利団体がAIを導入する支援が目的\\n地域社会への貢献にAIを役立てる構想\\n非営利の現場にAIが広がるきっかけになる\\n金額の大きさが取り組みの重みを示す\",\n      \"source\": \"\",\n      \"retwe",
       "stderr_preview": ""
     },
     {
@@ -44,7 +44,7 @@
       "code": 0,
       "status": "passed",
       "application_error": false,
-      "stdout_preview": "{\n  \"search_metadata\": {\n    \"id\": \"search_MG6OPWeEVjFdgLOP24jR8w7N\",\n    \"status\": \"Success\",\n    \"created_at\": \"2026-12-02T15:41:29Z\",\n    \"request_time_taken\": 1.09,\n    \"parsing_time_taken\": 0.03,\n    \"total_time_taken\": 1.11,\n    \"request_url\": \"https://www.youtube.com/results?search_query=OpenAI&gl=US&hl=en\",\n    \"html_url\": \"https://www.searchapi.io/api/v1/searches/search_MG6OPWeEVjFdgLOP24",
+      "stdout_preview": "{\n  \"search_metadata\": {\n    \"id\": \"search_JBAO2bkaoPu7GNZrD4n7XajE\",\n    \"status\": \"Success\",\n    \"created_at\": \"2026-12-03T20:14:08Z\",\n    \"request_time_taken\": 0.99,\n    \"parsing_time_taken\": 0.09,\n    \"total_time_taken\": 1.08,\n    \"request_url\": \"https://www.youtube.com/results?search_query=OpenAI&gl=US&hl=en\",\n    \"html_url\": \"https://www.searchapi.io/api/v1/searches/search_JBAO2bkaoPu7GNZrD4",
       "stderr_preview": ""
     },
     {
@@ -62,7 +62,7 @@
       "code": 0,
       "status": "passed",
       "application_error": false,
-      "stdout_preview": "{\n  \"id\": \"7JHRpejpC9T62ov1Jse3iQ\",\n  \"results\": [\n    {\n      \"title\": \"OpenAI News\",\n      \"link\": \"https://openai.com/news/\",\n      \"snippet\": \"OpenAI and AWS expand partnership at re:Invent — Cover. OpenAI and AWS expand partnership at re:Invent. Company ; People must remain in control of the future — ...\"\n    }\n  ]\n}\n",
+      "stdout_preview": "{\n  \"id\": \"9Q5lxroPZqaUFxWMdtTwzg\",\n  \"results\": [\n    {\n      \"title\": \"OpenAI News\",\n      \"link\": \"https://openai.com/news/\",\n      \"snippet\": \"All ; The demand for frontier intelligence — Cover. The demand for frontier intelligence. Research ; OpenAI and Salesforce partnership — Art card. OpenAI and ...\"\n    }\n  ]\n}\n",
       "stderr_preview": ""
     },
     {
@@ -79,7 +79,7 @@
       "code": 0,
       "status": "passed",
       "application_error": false,
-      "stdout_preview": "{\n  \"success\": true,\n  \"data\": [\n    {\n      \"id\": \"559651\",\n      \"question\": \"Xi Jinping out before 2027?\",\n      \"conditionId\": \"0xa467b14d51f01b957109d9cbb1d6c124fab2a089d52ed8f471d23c2812e743b7\",\n      \"slug\": \"xi-jinping-out-before-2027\",\n      \"resolutionSource\": \"\",\n      \"endDate\": \"2027-01-01T04:59:00Z\",\n      \"liquidity\": \"340709.54145\",\n      \"startDate\": \"2025-07-03T20:37:00.228Z\",\n  ",
+      "stdout_preview": "{\n  \"success\": true,\n  \"data\": [\n    {\n      \"id\": \"559651\",\n      \"question\": \"Xi Jinping out before 2027?\",\n      \"conditionId\": \"0xa467b14d51f01b957109d9cbb1d6c124fab2a089d52ed8f471d23c2812e743b7\",\n      \"slug\": \"xi-jinping-out-before-2027\",\n      \"resolutionSource\": \"\",\n      \"endDate\": \"2027-01-01T04:59:00Z\",\n      \"liquidity\": \"336617.05979\",\n      \"startDate\": \"2025-07-03T20:37:00.228Z\",\n  ",
       "stderr_preview": ""
     },
     {
@@ -141,7 +141,7 @@
       "code": 0,
       "status": "passed",
       "application_error": false,
-      "stdout_preview": "{\n  \"tweets\": [\n    {\n      \"type\": \"tweet\",\n      \"id\": \"2128152538411368824\",\n      \"url\": \"https://x.com/vasio01/status/2128152538411368824\",\n      \"twitterUrl\": \"https://twitter.com/vasio01/status/2128152538411368824\",\n      \"text\": \"@OpenAI finaly\",\n      \"source\": \"\",\n      \"retweetCount\": 0,\n      \"replyCount\": 0,\n      \"likeCount\": 0,\n      \"quoteCount\": 0,\n      \"viewCount\": 1,\n      \"cre",
+      "stdout_preview": "{\n  \"tweets\": [\n    {\n      \"type\": \"tweet\",\n      \"id\": \"2128583609204326409\",\n      \"url\": \"https://x.com/Joshuatrader1/status/2128583609204326409\",\n      \"twitterUrl\": \"https://twitter.com/Joshuatrader1/status/2128583609204326409\",\n      \"text\": \"📰 NSA asks AI firms including OpenAI and Anthropic to halt and restrict cryptography research.\\nA striking government move into AI security research.\\",
       "stderr_preview": ""
     },
     {
@@ -159,7 +159,7 @@
       "code": 0,
       "status": "passed",
       "application_error": false,
-      "stdout_preview": "{\n  \"search_metadata\": {\n    \"id\": \"search_JoY68Me7qNsgW9ZY6v0axRVb\",\n    \"status\": \"Success\",\n    \"created_at\": \"2026-12-02T15:41:39Z\",\n    \"request_time_taken\": 1.39,\n    \"parsing_time_taken\": 0.08,\n    \"total_time_taken\": 1.47,\n    \"request_url\": \"https://www.youtube.com/results?search_query=OpenAI&gl=US&hl=en\",\n    \"html_url\": \"https://www.searchapi.io/api/v1/searches/search_JoY68Me7qNsgW9ZY6v",
+      "stdout_preview": "{\n  \"search_metadata\": {\n    \"id\": \"search_o87gAV43YWhO7MWVQk1PwrlO\",\n    \"status\": \"Success\",\n    \"created_at\": \"2026-12-03T20:14:18Z\",\n    \"request_time_taken\": 1.25,\n    \"parsing_time_taken\": 0.07,\n    \"total_time_taken\": 1.32,\n    \"request_url\": \"https://www.youtube.com/results?search_query=OpenAI&gl=US&hl=en\",\n    \"html_url\": \"https://www.searchapi.io/api/v1/searches/search_o87gAV43YWhO7MWVQk",
       "stderr_preview": ""
     },
     {
@@ -179,7 +179,7 @@
       "code": 0,
       "status": "passed",
       "application_error": false,
-      "stdout_preview": "{\n  \"id\": \"jFc2NPqK0flFE88iD8HGYw\",\n  \"results\": [\n    {\n      \"title\": \"OpenAI News\",\n      \"link\": \"https://openai.com/news/\",\n      \"snippet\": \"OpenAI and AWS expand partnership at re:Invent — Cover. OpenAI and AWS expand partnership at re:Invent. Company ; People must remain in control of the future — ...\"\n    }\n  ]\n}\n",
+      "stdout_preview": "{\n  \"id\": \"n8v6Jaw13CPqYH9pInuTzA\",\n  \"results\": [\n    {\n      \"title\": \"OpenAI News\",\n      \"link\": \"https://openai.com/news/\",\n      \"snippet\": \"All ; The demand for frontier intelligence — Cover. The demand for frontier intelligence. Research ; OpenAI and Salesforce partnership — Art card. OpenAI and ...\"\n    }\n  ]\n}\n",
       "stderr_preview": ""
     },
     {
@@ -198,7 +198,7 @@
       "code": 0,
       "status": "passed",
       "application_error": false,
-      "stdout_preview": "{\n  \"success\": true,\n  \"data\": [\n    {\n      \"id\": \"559651\",\n      \"question\": \"Xi Jinping out before 2027?\",\n      \"conditionId\": \"0xa467b14d51f01b957109d9cbb1d6c124fab2a089d52ed8f471d23c2812e743b7\",\n      \"slug\": \"xi-jinping-out-before-2027\",\n      \"resolutionSource\": \"\",\n      \"endDate\": \"2027-01-01T04:59:00Z\",\n      \"liquidity\": \"340709.54145\",\n      \"startDate\": \"2025-07-03T20:37:00.228Z\",\n  ",
+      "stdout_preview": "{\n  \"success\": true,\n  \"data\": [\n    {\n      \"id\": \"559651\",\n      \"question\": \"Xi Jinping out before 2027?\",\n      \"conditionId\": \"0xa467b14d51f01b957109d9cbb1d6c124fab2a089d52ed8f471d23c2812e743b7\",\n      \"slug\": \"xi-jinping-out-before-2027\",\n      \"resolutionSource\": \"\",\n      \"endDate\": \"2027-01-01T04:59:00Z\",\n      \"liquidity\": \"336617.05979\",\n      \"startDate\": \"2025-07-03T20:37:00.228Z\",\n  ",
       "stderr_preview": ""
     },
     {
@@ -246,7 +246,7 @@
       "code": 0,
       "status": "passed",
       "application_error": false,
-      "stdout_preview": "{\n  \"tweets\": [\n    {\n      \"type\": \"tweet\",\n      \"id\": \"2128152614512545893\",\n      \"url\": \"https://x.com/Ashhling86/status/2128152614512545893\",\n      \"twitterUrl\": \"https://twitter.com/Ashhling86/status/2128152614512545893\",\n      \"text\": \"@ellivien You’re right. The way it’s formulated it is very suspicious. And you can’t trust OpenAI with such things. \\nThe thing with Azure… I read their cod",
+      "stdout_preview": "{\n  \"tweets\": [\n    {\n      \"type\": \"tweet\",\n      \"id\": \"2128583622311428207\",\n      \"url\": \"https://x.com/CryptoCraft/status/2128583622311428207\",\n      \"twitterUrl\": \"https://twitter.com/CryptoCraft/status/2128583622311428207\",\n      \"text\": \"🚨 HIGH IMPACT\\nOpenAI, Anthropic disclosures triggered US encryption warning: FT\\n#bitcoin https://t.co/H6nE5QVIP1\",\n      \"source\": \"\",\n      \"retweetCou",
       "stderr_preview": ""
     },
     {
@@ -262,7 +262,7 @@
       "code": 0,
       "status": "passed",
       "application_error": false,
-      "stdout_preview": "{\n  \"search_metadata\": {\n    \"id\": \"search_zV8qOXeM56clGXyowepJnE5N\",\n    \"status\": \"Success\",\n    \"created_at\": \"2026-12-02T15:41:48Z\",\n    \"request_time_taken\": 2.26,\n    \"parsing_time_taken\": 0.19,\n    \"total_time_taken\": 2.45,\n    \"request_url\": \"https://www.youtube.com/results?search_query=OpenAI&gl=US&hl=en\",\n    \"html_url\": \"https://www.searchapi.io/api/v1/searches/search_zV8qOXeM56clGXyowe",
+      "stdout_preview": "{\n  \"search_metadata\": {\n    \"id\": \"search_16dWXw4JOrIZWw6z3vqoKNGl\",\n    \"status\": \"Success\",\n    \"created_at\": \"2026-12-03T20:14:25Z\",\n    \"request_time_taken\": 1.42,\n    \"parsing_time_taken\": 0.08,\n    \"total_time_taken\": 1.5,\n    \"request_url\": \"https://www.youtube.com/results?search_query=OpenAI&gl=US&hl=en\",\n    \"html_url\": \"https://www.searchapi.io/api/v1/searches/search_16dWXw4JOrIZWw6z3vq",
       "stderr_preview": ""
     },
     {
@@ -280,7 +280,7 @@
       "code": 0,
       "status": "passed",
       "application_error": false,
-      "stdout_preview": "{\n  \"id\": \"-L7M9a4XFwa6i7yrvpeqHQ\",\n  \"results\": [\n    {\n      \"title\": \"OpenAI News\",\n      \"link\": \"https://openai.com/news/\",\n      \"snippet\": \"OpenAI and AWS expand partnership at re:Invent — Cover. OpenAI and AWS expand partnership at re:Invent. Company ; People must remain in control of the future — ...\"\n    }\n  ]\n}\n",
+      "stdout_preview": "{\n  \"id\": \"vIbF_Gf8WT2UbOOLupH79g\",\n  \"results\": [\n    {\n      \"title\": \"OpenAI News\",\n      \"link\": \"https://openai.com/news/\",\n      \"snippet\": \"All ; The demand for frontier intelligence — Cover. The demand for frontier intelligence. Research ; OpenAI and Salesforce partnership — Art card. OpenAI and ...\"\n    }\n  ]\n}\n",
       "stderr_preview": ""
     },
     {
@@ -297,7 +297,7 @@
       "code": 0,
       "status": "passed",
       "application_error": false,
-      "stdout_preview": "{\n  \"success\": true,\n  \"data\": [\n    {\n      \"id\": \"559651\",\n      \"question\": \"Xi Jinping out before 2027?\",\n      \"conditionId\": \"0xa467b14d51f01b957109d9cbb1d6c124fab2a089d52ed8f471d23c2812e743b7\",\n      \"slug\": \"xi-jinping-out-before-2027\",\n      \"resolutionSource\": \"\",\n      \"endDate\": \"2027-01-01T04:59:00Z\",\n      \"liquidity\": \"340709.54145\",\n      \"startDate\": \"2025-07-03T20:37:00.228Z\",\n  ",
+      "stdout_preview": "{\n  \"success\": true,\n  \"data\": [\n    {\n      \"id\": \"559651\",\n      \"question\": \"Xi Jinping out before 2027?\",\n      \"conditionId\": \"0xa467b14d51f01b957109d9cbb1d6c124fab2a089d52ed8f471d23c2812e743b7\",\n      \"slug\": \"xi-jinping-out-before-2027\",\n      \"resolutionSource\": \"\",\n      \"endDate\": \"2027-01-01T04:59:00Z\",\n      \"liquidity\": \"336617.05979\",\n      \"startDate\": \"2025-07-03T20:37:00.228Z\",\n  ",
       "stderr_preview": ""
     },
     {
