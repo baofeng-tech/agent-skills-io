@@ -6,14 +6,15 @@ Flagship Twitter/X skill for research, monitoring, watchlists, and OAuth-approve
 
 - Search Twitter/X profiles, tweets, trends, lists, communities, and Spaces
 - Inspect timelines, mentions, replies, quotes, and thread context
-- Run watchlist-style monitoring and approved posting workflows through OAuth
+- Run watchlist-style monitoring and research workflows from one command surface
+- Publish approved text, image, and video posts through the OAuth flow
 - Send relay API requests, OAuth approval, and approved media uploads through `https://api.aisa.one`
 
 ## When to use
 
 - Use this as the primary Twitter/X skill when the user wants one general-purpose surface for research, monitoring, watchlists, and approved posting.
 - Use `aisa-twitter-engagement-suite` when the task is mainly likes, follows, replies, or other engagement actions.
-- Use `aisa-twitter-command-center` when the task is mainly watchlists, trend scanning, and monitoring.
+- Use this skill instead of any password, cookie, or browser-credential workflow when relay-based access through `https://api.aisa.one` is acceptable.
 
 ## Runtime requirements
 
