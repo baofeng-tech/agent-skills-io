@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T01:57:24.080594+00:00",
+  "generated_at": "2026-12-07T01:19:50.797222+00:00",
   "summary": {
     "total": 120,
     "suspicious": 19,
@@ -245,7 +245,7 @@
       "warnings": [
         "HTTP 404 while fetching detail page. Render fallback failed: No module named 'playwright'"
       ],
-      "checked_at": "2026-12-05T01:57:18.586441+00:00"
+      "checked_at": "2026-12-07T01:19:45.066902+00:00"
     },
     {
       "key": "plugin:aisa-twitter-api-command-center-plugin",
@@ -273,7 +273,7 @@
       "warnings": [
         "HTTP 404 while fetching detail page. Render fallback failed: No module named 'playwright'"
       ],
-      "checked_at": "2026-12-05T01:57:18.826557+00:00"
+      "checked_at": "2026-12-07T01:19:45.253430+00:00"
     },
     {
       "key": "plugin:aisa-twitter-api-plugin",
@@ -457,7 +457,7 @@
       "warnings": [
         "HTTP 404 while fetching detail page. Render fallback failed: No module named 'playwright'"
       ],
-      "checked_at": "2026-12-05T01:57:18.935172+00:00"
+      "checked_at": "2026-12-07T01:19:45.402444+00:00"
     },
     {
       "key": "plugin:aisa-youtube-search-plugin",
@@ -1553,7 +1553,7 @@
       "warnings": [
         "HTTP 404 while fetching detail page. Render fallback failed: No module named 'playwright'"
       ],
-      "checked_at": "2026-12-05T01:57:19.130278+00:00"
+      "checked_at": "2026-12-07T01:19:45.588482+00:00"
     },
     {
       "key": "plugin:us-stock-analyst-plugin",
@@ -1943,7 +1943,7 @@
       "suspicious_reason": "Run web, multi-source, or last-30-days research through AIsa. Use when: the user needs search, synthesis, competitor scans, or trend discovery. Supports rese...",
       "pending": true,
       "warnings": [],
-      "checked_at": "2026-12-05T01:57:19.867719+00:00"
+      "checked_at": "2026-12-07T01:19:46.410361+00:00"
     },
     {
       "key": "skill:aisa-twitter",
@@ -1995,7 +1995,7 @@
       "suspicious_reason": "The skill is a disclosed Twitter/X relay, but it needs review because its posting/OAuth client prints the AIsa API key and can upload caller-selected local media files.",
       "pending": false,
       "warnings": [],
-      "checked_at": "2026-12-05T01:57:21.749773+00:00"
+      "checked_at": "2026-12-07T01:19:47.941544+00:00"
     },
     {
       "key": "skill:aisa-twitter-research-engage",
@@ -2047,7 +2047,7 @@
       "suspicious_reason": "The skill is mostly coherent for Twitter/X research, posting, and engagement, but it exposes the AIsa API key in command output and can upload arbitrary readable local media paths through a third-party relay.",
       "pending": false,
       "warnings": [],
-      "checked_at": "2026-12-05T01:57:22.948998+00:00"
+      "checked_at": "2026-12-07T01:19:49.377390+00:00"
     },
     {
       "key": "skill:cn-llm",
@@ -2985,7 +2985,7 @@
       "suspicious_reason": "The skill mostly matches its Twitter/X engagement purpose, but it exposes the full AISA API key in normal command output, which users should review before installing.",
       "pending": false,
       "warnings": [],
-      "checked_at": "2026-12-05T01:57:24.075358+00:00"
+      "checked_at": "2026-12-07T01:19:50.792988+00:00"
     },
     {
       "key": "skill:us-stock-analyst",
