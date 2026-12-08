@@ -28,7 +28,7 @@
       "code": 0,
       "status": "passed",
       "application_error": false,
-      "stdout_preview": "{\n  \"tweets\": [\n    {\n      \"type\": \"tweet\",\n      \"id\": \"2129746996860989608\",\n      \"url\": \"https://x.com/Jasmineptvp/status/2129746996860989608\",\n      \"twitterUrl\": \"https://twitter.com/Jasmineptvp/status/2129746996860989608\",\n      \"text\": \"Pickle 的知产周报第03期：Apple 与 Optis 案许可费须重新估值，OpenAI 反诉 Apple，PRS 申请加入丹麦 Suno 版权诉讼。另附 Udio 日志取证、VLSI 专利有效性及 ROSS 法律检索 AI 案进展。 https://t.co/ZIzADWZ1D9\",\n      \"",
+      "stdout_preview": "{\n  \"tweets\": [\n    {\n      \"type\": \"tweet\",\n      \"id\": \"2130187963225284673\",\n      \"url\": \"https://x.com/MarketechAPAC/status/2130187963225284673\",\n      \"twitterUrl\": \"https://twitter.com/MarketechAPAC/status/2130187963225284673\",\n      \"text\": \"The partnership gives Adform clients in markets including Singapore, Malaysia, Indonesia and the Philippines access to ChatGPT Ads and its AI-powered ",
       "stderr_preview": ""
     },
     {
@@ -44,7 +44,7 @@
       "code": 0,
       "status": "passed",
       "application_error": false,
-      "stdout_preview": "{\n  \"search_metadata\": {\n    \"id\": \"search_b65xNDvgndH7qmpo348d73q0\",\n    \"status\": \"Success\",\n    \"created_at\": \"2026-12-07T01:17:14Z\",\n    \"request_time_taken\": 1.53,\n    \"parsing_time_taken\": 0.03,\n    \"total_time_taken\": 1.56,\n    \"request_url\": \"https://www.youtube.com/results?search_query=OpenAI&gl=US&hl=en\",\n    \"html_url\": \"https://www.searchapi.io/api/v1/searches/search_b65xNDvgndH7qmpo34",
+      "stdout_preview": "{\n  \"search_metadata\": {\n    \"id\": \"search_z9qLVyexP1TJRwwrEeMEoPrY\",\n    \"status\": \"Success\",\n    \"created_at\": \"2026-12-08T06:29:34Z\",\n    \"request_time_taken\": 2.36,\n    \"parsing_time_taken\": 0.07,\n    \"total_time_taken\": 2.43,\n    \"request_url\": \"https://www.youtube.com/results?search_query=OpenAI&gl=US&hl=en\",\n    \"html_url\": \"https://www.searchapi.io/api/v1/searches/search_z9qLVyexP1TJRwwrEe",
       "stderr_preview": ""
     },
     {
@@ -62,7 +62,7 @@
       "code": 0,
       "status": "passed",
       "application_error": false,
-      "stdout_preview": "{\n  \"id\": \"5CcBVEjdaEVpjdjENkAStw\",\n  \"results\": [\n    {\n      \"title\": \"OpenAI News\",\n      \"link\": \"https://openai.com/news/\",\n      \"snippet\": \"Joint statement from OpenAI and Anthropic on recent advances in cryptography – Cover. Joint statement from OpenAI and Anthropic on recent advances in ...\"\n    }\n  ]\n}\n",
+      "stdout_preview": "{\n  \"id\": \"R869V4ADSFSkOP7q6RoY7A\",\n  \"results\": [\n    {\n      \"title\": \"OpenAI News\",\n      \"link\": \"https://openai.com/news/\",\n      \"snippet\": \"Joint statement from OpenAI and Anthropic on recent advances in cryptography – Cover. Joint statement from OpenAI and Anthropic on recent advances in ...\"\n    }\n  ]\n}\n",
       "stderr_preview": ""
     },
     {
@@ -79,7 +79,7 @@
       "code": 0,
       "status": "passed",
       "application_error": false,
-      "stdout_preview": "{\n  \"success\": true,\n  \"data\": [\n    {\n      \"id\": \"559651\",\n      \"question\": \"Xi Jinping out before 2027?\",\n      \"conditionId\": \"0xa467b14d51f01b957109d9cbb1d6c124fab2a089d52ed8f471d23c2812e743b7\",\n      \"slug\": \"xi-jinping-out-before-2027\",\n      \"resolutionSource\": \"\",\n      \"endDate\": \"2027-01-01T04:59:00Z\",\n      \"liquidity\": \"341175.4557\",\n      \"startDate\": \"2025-07-03T20:37:00.228Z\",\n   ",
+      "stdout_preview": "{\n  \"success\": true,\n  \"data\": [\n    {\n      \"id\": \"559651\",\n      \"question\": \"Xi Jinping out before 2027?\",\n      \"conditionId\": \"0xa467b14d51f01b957109d9cbb1d6c124fab2a089d52ed8f471d23c2812e743b7\",\n      \"slug\": \"xi-jinping-out-before-2027\",\n      \"resolutionSource\": \"\",\n      \"endDate\": \"2027-01-01T04:59:00Z\",\n      \"liquidity\": \"353658.03415\",\n      \"startDate\": \"2025-07-03T20:37:00.228Z\",\n  ",
       "stderr_preview": ""
     },
     {
@@ -141,7 +141,7 @@
       "code": 0,
       "status": "passed",
       "application_error": false,
-      "stdout_preview": "{\n  \"tweets\": [\n    {\n      \"type\": \"tweet\",\n      \"id\": \"2129747039680688177\",\n      \"url\": \"https://x.com/getgetgo/status/2129747039680688177\",\n      \"twitterUrl\": \"https://twitter.com/getgetgo/status/2129747039680688177\",\n      \"text\": \"先停了研究，不等于已经立了法。\\n\\n路透社12月6日报道，美国NSA正考虑限制AI公司做密码分析：敏感工作要有美方安全许可，限制商用AI找加密弱点，重大发现先交NSA。谷歌、OpenAI、Anthropic已应要求暂停；谷歌自11月、Anthropic自10月。路透写明尚非已确认的正式法规。\\n\\n闸先拉了，规矩还没",
+      "stdout_preview": "{\n  \"tweets\": [\n    {\n      \"type\": \"tweet\",\n      \"id\": \"2130188018397167648\",\n      \"url\": \"https://x.com/Xiemaimai610/status/2130188018397167648\",\n      \"twitterUrl\": \"https://twitter.com/Xiemaimai610/status/2130188018397167648\",\n      \"text\": \"⚠️AI 巨头开始联手打破平台壁垒了！\\n\\n未来，你可能不再需要被某一家 AI 平台绑定。\\n\\nOpenAI、微软、英伟达、Notion 四家公司宣布共同推动一项名为 Interoperable Context上下文互通 的计划。\\n\\n核心目标是建立 AI Agent 之间的通用标准，让不同平台的",
       "stderr_preview": ""
     },
     {
@@ -159,7 +159,7 @@
       "code": 0,
       "status": "passed",
       "application_error": false,
-      "stdout_preview": "{\n  \"search_metadata\": {\n    \"id\": \"search_JBAO2bkaoPu7qXLBY4n7XajE\",\n    \"status\": \"Success\",\n    \"created_at\": \"2026-12-07T01:17:25Z\",\n    \"request_time_taken\": 1.09,\n    \"parsing_time_taken\": 0.03,\n    \"total_time_taken\": 1.11,\n    \"request_url\": \"https://www.youtube.com/results?search_query=OpenAI&gl=US&hl=en\",\n    \"html_url\": \"https://www.searchapi.io/api/v1/searches/search_JBAO2bkaoPu7qXLBY4",
+      "stdout_preview": "{\n  \"search_metadata\": {\n    \"id\": \"search_yawpDZvY5RcDXpJ6bvWPdXoM\",\n    \"status\": \"Success\",\n    \"created_at\": \"2026-12-08T06:29:47Z\",\n    \"request_time_taken\": 1.26,\n    \"parsing_time_taken\": 0.04,\n    \"total_time_taken\": 1.3,\n    \"request_url\": \"https://www.youtube.com/results?search_query=OpenAI&gl=US&hl=en\",\n    \"html_url\": \"https://www.searchapi.io/api/v1/searches/search_yawpDZvY5RcDXpJ6bvW",
       "stderr_preview": ""
     },
     {
@@ -179,7 +179,7 @@
       "code": 0,
       "status": "passed",
       "application_error": false,
-      "stdout_preview": "{\n  \"id\": \"ylLbi-bU7SIh6FGqNnmQNA\",\n  \"results\": [\n    {\n      \"title\": \"OpenAI News\",\n      \"link\": \"https://openai.com/news/\",\n      \"snippet\": \"Joint statement from OpenAI and Anthropic on recent advances in cryptography – Cover. Joint statement from OpenAI and Anthropic on recent advances in ...\"\n    }\n  ]\n}\n",
+      "stdout_preview": "{\n  \"id\": \"gs1cHoC_zv6LNVWRt8f7hA\",\n  \"results\": [\n    {\n      \"title\": \"OpenAI News\",\n      \"link\": \"https://openai.com/news/\",\n      \"snippet\": \"Joint statement from OpenAI and Anthropic on recent advances in cryptography – Cover. Joint statement from OpenAI and Anthropic on recent advances in ...\"\n    }\n  ]\n}\n",
       "stderr_preview": ""
     },
     {
@@ -198,7 +198,7 @@
       "code": 0,
       "status": "passed",
       "application_error": false,
-      "stdout_preview": "{\n  \"success\": true,\n  \"data\": [\n    {\n      \"id\": \"559651\",\n      \"question\": \"Xi Jinping out before 2027?\",\n      \"conditionId\": \"0xa467b14d51f01b957109d9cbb1d6c124fab2a089d52ed8f471d23c2812e743b7\",\n      \"slug\": \"xi-jinping-out-before-2027\",\n      \"resolutionSource\": \"\",\n      \"endDate\": \"2027-01-01T04:59:00Z\",\n      \"liquidity\": \"341175.4557\",\n      \"startDate\": \"2025-07-03T20:37:00.228Z\",\n   ",
+      "stdout_preview": "{\n  \"success\": true,\n  \"data\": [\n    {\n      \"id\": \"559651\",\n      \"question\": \"Xi Jinping out before 2027?\",\n      \"conditionId\": \"0xa467b14d51f01b957109d9cbb1d6c124fab2a089d52ed8f471d23c2812e743b7\",\n      \"slug\": \"xi-jinping-out-before-2027\",\n      \"resolutionSource\": \"\",\n      \"endDate\": \"2027-01-01T04:59:00Z\",\n      \"liquidity\": \"353658.03415\",\n      \"startDate\": \"2025-07-03T20:37:00.228Z\",\n  ",
       "stderr_preview": ""
     },
     {
@@ -246,7 +246,7 @@
       "code": 0,
       "status": "passed",
       "application_error": false,
-      "stdout_preview": "{\n  \"tweets\": [\n    {\n      \"type\": \"tweet\",\n      \"id\": \"2129747053781885349\",\n      \"url\": \"https://x.com/Jasmineptvp/status/2129747053781885349\",\n      \"twitterUrl\": \"https://twitter.com/Jasmineptvp/status/2129747053781885349\",\n      \"text\": \"Pickle’s IP Weekly, Issue 03: Apple’s patent royalty goes back for reassessment, OpenAI countersues Apple, and PRS seeks to join the Danish Suno case. Plu",
+      "stdout_preview": "{\n  \"tweets\": [\n    {\n      \"type\": \"tweet\",\n      \"id\": \"2130188018397167648\",\n      \"url\": \"https://x.com/Xiemaimai610/status/2130188018397167648\",\n      \"twitterUrl\": \"https://twitter.com/Xiemaimai610/status/2130188018397167648\",\n      \"text\": \"⚠️AI 巨头开始联手打破平台壁垒了！\\n\\n未来，你可能不再需要被某一家 AI 平台绑定。\\n\\nOpenAI、微软、英伟达、Notion 四家公司宣布共同推动一项名为 Interoperable Context上下文互通 的计划。\\n\\n核心目标是建立 AI Agent 之间的通用标准，让不同平台的",
       "stderr_preview": ""
     },
     {
@@ -262,7 +262,7 @@
       "code": 0,
       "status": "passed",
       "application_error": false,
-      "stdout_preview": "{\n  \"search_metadata\": {\n    \"id\": \"search_dXG2jzvrlqTZMOKAbeYoaOb8\",\n    \"status\": \"Success\",\n    \"created_at\": \"2026-12-07T01:17:33Z\",\n    \"request_time_taken\": 7.39,\n    \"parsing_time_taken\": 0.09,\n    \"total_time_taken\": 7.47,\n    \"request_url\": \"https://www.youtube.com/results?search_query=OpenAI&gl=US&hl=en\",\n    \"html_url\": \"https://www.searchapi.io/api/v1/searches/search_dXG2jzvrlqTZMOKAbe",
+      "stdout_preview": "{\n  \"search_metadata\": {\n    \"id\": \"search_Lpb2Z8vDqdsLK6nLVkVgQzRy\",\n    \"status\": \"Success\",\n    \"created_at\": \"2026-12-08T06:29:55Z\",\n    \"request_time_taken\": 1.16,\n    \"parsing_time_taken\": 0.06,\n    \"total_time_taken\": 1.22,\n    \"request_url\": \"https://www.youtube.com/results?search_query=OpenAI&gl=US&hl=en\",\n    \"html_url\": \"https://www.searchapi.io/api/v1/searches/search_Lpb2Z8vDqdsLK6nLVk",
       "stderr_preview": ""
     },
     {
@@ -280,7 +280,7 @@
       "code": 0,
       "status": "passed",
       "application_error": false,
-      "stdout_preview": "{\n  \"id\": \"1VFotgsEazWeLXI8626k6w\",\n  \"results\": [\n    {\n      \"title\": \"OpenAI News\",\n      \"link\": \"https://openai.com/news/\",\n      \"snippet\": \"Joint statement from OpenAI and Anthropic on recent advances in cryptography – Cover. Joint statement from OpenAI and Anthropic on recent advances in ...\"\n    }\n  ]\n}\n",
+      "stdout_preview": "{\n  \"id\": \"0I73SsDd4IN-jvaopNBWnA\",\n  \"results\": [\n    {\n      \"title\": \"OpenAI News\",\n      \"link\": \"https://openai.com/news/\",\n      \"snippet\": \"Joint statement from OpenAI and Anthropic on recent advances in cryptography – Cover. Joint statement from OpenAI and Anthropic on recent advances in ...\"\n    }\n  ]\n}\n",
       "stderr_preview": ""
     },
     {
@@ -297,7 +297,7 @@
       "code": 0,
       "status": "passed",
       "application_error": false,
-      "stdout_preview": "{\n  \"success\": true,\n  \"data\": [\n    {\n      \"id\": \"559651\",\n      \"question\": \"Xi Jinping out before 2027?\",\n      \"conditionId\": \"0xa467b14d51f01b957109d9cbb1d6c124fab2a089d52ed8f471d23c2812e743b7\",\n      \"slug\": \"xi-jinping-out-before-2027\",\n      \"resolutionSource\": \"\",\n      \"endDate\": \"2027-01-01T04:59:00Z\",\n      \"liquidity\": \"341175.4557\",\n      \"startDate\": \"2025-07-03T20:37:00.228Z\",\n   ",
+      "stdout_preview": "{\n  \"success\": true,\n  \"data\": [\n    {\n      \"id\": \"559651\",\n      \"question\": \"Xi Jinping out before 2027?\",\n      \"conditionId\": \"0xa467b14d51f01b957109d9cbb1d6c124fab2a089d52ed8f471d23c2812e743b7\",\n      \"slug\": \"xi-jinping-out-before-2027\",\n      \"resolutionSource\": \"\",\n      \"endDate\": \"2027-01-01T04:59:00Z\",\n      \"liquidity\": \"353658.03415\",\n      \"startDate\": \"2025-07-03T20:37:00.228Z\",\n  ",
       "stderr_preview": ""
     },
     {
