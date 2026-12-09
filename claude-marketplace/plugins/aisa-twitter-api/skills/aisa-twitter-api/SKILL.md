@@ -9,7 +9,7 @@ when_to_use: the user needs one flagship Twitter skill for search, trend trackin
 
 # AIsa Twitter API Command Center
 
-Flagship Twitter/X skill for research, monitoring, watchlists, and OAuth-approved posting through the AIsa relay at `https://api.aisa.one`.
+Flagship Twitter/X command-center skill for research, monitoring, watchlists, and OAuth-approved posting through the AIsa relay at `https://api.aisa.one`.
 
 ## When to use
 

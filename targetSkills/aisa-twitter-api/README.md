@@ -1,6 +1,6 @@
 # AIsa Twitter API
 
-Flagship Twitter/X skill for research, monitoring, watchlists, and OAuth-approved posting through the AIsa relay at `https://api.aisa.one`.
+Flagship Twitter/X command-center skill for research, monitoring, watchlists, and OAuth-approved posting through the AIsa relay at `https://api.aisa.one`.
 
 ## What it does
 
