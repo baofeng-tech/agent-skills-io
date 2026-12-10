@@ -28,7 +28,7 @@
       "code": 0,
       "status": "passed",
       "application_error": false,
-      "stdout_preview": "{\n  \"tweets\": [\n    {\n      \"type\": \"tweet\",\n      \"id\": \"2130515186025222535\",\n      \"url\": \"https://x.com/taiyanghere/status/2130515186025222535\",\n      \"twitterUrl\": \"https://twitter.com/taiyanghere/status/2130515186025222535\",\n      \"text\": \"🔥 快抢注！OpenAI 给 Dot 推出专属 AI 邮箱了，后缀 @dotmail.com！\\n\\n继 Meta Muse 之后，ChatGPT 的个人 AI Agent 也有自己的邮箱了！\\n\\n以后甚至不用打开 ChatGPT，直接给 Dot 发邮件就能安排工作。\\n\\n✅ 发送任务邮件，让 AI 执",
+      "stdout_preview": "{\n  \"tweets\": [\n    {\n      \"type\": \"tweet\",\n      \"id\": \"2130941192120529080\",\n      \"url\": \"https://x.com/stfnwille/status/2130941192120529080\",\n      \"twitterUrl\": \"https://twitter.com/stfnwille/status/2130941192120529080\",\n      \"text\": \"X\\n\\nAero teams know a local gain can hurt the whole car. The opportunity I see in Mazda’s work with OpenAI: bring that expertise into design decisions earlie",
       "stderr_preview": ""
     },
     {
@@ -44,7 +44,7 @@
       "code": 0,
       "status": "passed",
       "application_error": false,
-      "stdout_preview": "{\n  \"search_metadata\": {\n    \"id\": \"search_mpO7djkNqosZjKB5JvAPE9xq\",\n    \"status\": \"Success\",\n    \"created_at\": \"2026-12-09T04:09:48Z\",\n    \"request_time_taken\": 1.39,\n    \"parsing_time_taken\": 0.06,\n    \"total_time_taken\": 1.45,\n    \"request_url\": \"https://www.youtube.com/results?search_query=OpenAI&gl=US&hl=en\",\n    \"html_url\": \"https://www.searchapi.io/api/v1/searches/search_mpO7djkNqosZjKB5Jv",
+      "stdout_preview": "{\n  \"search_metadata\": {\n    \"id\": \"search_W75dANvqloTKm9O6W4blrDJ3\",\n    \"status\": \"Success\",\n    \"created_at\": \"2026-12-10T08:22:34Z\",\n    \"request_time_taken\": 1.89,\n    \"parsing_time_taken\": 0.07,\n    \"total_time_taken\": 1.95,\n    \"request_url\": \"https://www.youtube.com/results?search_query=OpenAI&gl=US&hl=en\",\n    \"html_url\": \"https://www.searchapi.io/api/v1/searches/search_W75dANvqloTKm9O6W4",
       "stderr_preview": ""
     },
     {
@@ -62,7 +62,7 @@
       "code": 0,
       "status": "passed",
       "application_error": false,
-      "stdout_preview": "{\n  \"id\": \"fB1U4jO2aXOs01moE0UEgQ\",\n  \"results\": [\n    {\n      \"title\": \"OpenAI News\",\n      \"link\": \"https://openai.com/news/\",\n      \"snippet\": \"All ; Tracing the impact of a single vulnerability — Cover. Scaling a coordinated response to critical vulnerabilities ; Millennium expands access to OpenAI ...\"\n    }\n  ]\n}\n",
+      "stdout_preview": "{\n  \"id\": \"99BNO0LMSC7nMIYdhvGxkA\",\n  \"results\": [\n    {\n      \"title\": \"OpenAI News\",\n      \"link\": \"https://openai.com/news/\",\n      \"snippet\": \"Violence interventions in ChatGPT — cover. Preventing violence-related harm in ChatGPT. Safety and Alignment ; How Mazda and OpenAI are rethinking automotive ...\"\n    }\n  ]\n}\n",
       "stderr_preview": ""
     },
     {
@@ -79,7 +79,7 @@
       "code": 0,
       "status": "passed",
       "application_error": false,
-      "stdout_preview": "{\n  \"success\": true,\n  \"data\": [\n    {\n      \"id\": \"559651\",\n      \"question\": \"Xi Jinping out before 2027?\",\n      \"conditionId\": \"0xa467b14d51f01b957109d9cbb1d6c124fab2a089d52ed8f471d23c2812e743b7\",\n      \"slug\": \"xi-jinping-out-before-2027\",\n      \"resolutionSource\": \"\",\n      \"endDate\": \"2027-01-01T04:59:00Z\",\n      \"liquidity\": \"360484.13216\",\n      \"startDate\": \"2025-07-03T20:37:00.228Z\",\n  ",
+      "stdout_preview": "{\n  \"success\": true,\n  \"data\": [\n    {\n      \"id\": \"559651\",\n      \"question\": \"Xi Jinping out before 2027?\",\n      \"conditionId\": \"0xa467b14d51f01b957109d9cbb1d6c124fab2a089d52ed8f471d23c2812e743b7\",\n      \"slug\": \"xi-jinping-out-before-2027\",\n      \"resolutionSource\": \"\",\n      \"endDate\": \"2027-01-01T04:59:00Z\",\n      \"liquidity\": \"437318.05397\",\n      \"startDate\": \"2025-07-03T20:37:00.228Z\",\n  ",
       "stderr_preview": ""
     },
     {
@@ -141,7 +141,7 @@
       "code": 0,
       "status": "passed",
       "application_error": false,
-      "stdout_preview": "{\n  \"tweets\": [\n    {\n      \"type\": \"tweet\",\n      \"id\": \"2130515186025222535\",\n      \"url\": \"https://x.com/taiyanghere/status/2130515186025222535\",\n      \"twitterUrl\": \"https://twitter.com/taiyanghere/status/2130515186025222535\",\n      \"text\": \"🔥 快抢注！OpenAI 给 Dot 推出专属 AI 邮箱了，后缀 @dotmail.com！\\n\\n继 Meta Muse 之后，ChatGPT 的个人 AI Agent 也有自己的邮箱了！\\n\\n以后甚至不用打开 ChatGPT，直接给 Dot 发邮件就能安排工作。\\n\\n✅ 发送任务邮件，让 AI 执",
+      "stdout_preview": "{\n  \"tweets\": [\n    {\n      \"type\": \"tweet\",\n      \"id\": \"2130941234617467079\",\n      \"url\": \"https://x.com/Unboxholics/status/2130941234617467079\",\n      \"twitterUrl\": \"https://twitter.com/Unboxholics/status/2130941234617467079\",\n      \"text\": \"OpenAI: Νέα μέτρα στο ChatGPT για συνομιλίες με κίνδυνο βίας https://t.co/5pLG3yiLGK\",\n      \"source\": \"\",\n      \"retweetCount\": 0,\n      \"replyCount\": 0,",
       "stderr_preview": ""
     },
     {
@@ -159,7 +159,7 @@
       "code": 0,
       "status": "passed",
       "application_error": false,
-      "stdout_preview": "{\n  \"search_metadata\": {\n    \"id\": \"search_yG2Vzg4wPpTgoLNG3vMDRdNp\",\n    \"status\": \"Success\",\n    \"created_at\": \"2026-12-09T04:10:00Z\",\n    \"request_time_taken\": 2.45,\n    \"parsing_time_taken\": 0.07,\n    \"total_time_taken\": 2.52,\n    \"request_url\": \"https://www.youtube.com/results?search_query=OpenAI&gl=US&hl=en\",\n    \"html_url\": \"https://www.searchapi.io/api/v1/searches/search_yG2Vzg4wPpTgoLNG3v",
+      "stdout_preview": "{\n  \"search_metadata\": {\n    \"id\": \"search_1g3L6weL3bSJqy2dBkpaP2rB\",\n    \"status\": \"Success\",\n    \"created_at\": \"2026-12-10T08:22:46Z\",\n    \"request_time_taken\": 1.22,\n    \"parsing_time_taken\": 0.07,\n    \"total_time_taken\": 1.29,\n    \"request_url\": \"https://www.youtube.com/results?search_query=OpenAI&gl=US&hl=en\",\n    \"html_url\": \"https://www.searchapi.io/api/v1/searches/search_1g3L6weL3bSJqy2dBk",
       "stderr_preview": ""
     },
     {
@@ -179,7 +179,7 @@
       "code": 0,
       "status": "passed",
       "application_error": false,
-      "stdout_preview": "{\n  \"id\": \"e2730Y8r7bhid8sx1Ps4Sw\",\n  \"results\": [\n    {\n      \"title\": \"OpenAI News\",\n      \"link\": \"https://openai.com/news/\",\n      \"snippet\": \"All ; Tracing the impact of a single vulnerability — Cover. Scaling a coordinated response to critical vulnerabilities ; Millennium expands access to OpenAI ...\"\n    }\n  ]\n}\n",
+      "stdout_preview": "{\n  \"id\": \"MQwUOrue7nZj6QfTSWxRxw\",\n  \"results\": [\n    {\n      \"title\": \"OpenAI News\",\n      \"link\": \"https://openai.com/news/\",\n      \"snippet\": \"Violence interventions in ChatGPT — cover. Preventing violence-related harm in ChatGPT. Safety and Alignment ; How Mazda and OpenAI are rethinking automotive ...\"\n    }\n  ]\n}\n",
       "stderr_preview": ""
     },
     {
@@ -198,7 +198,7 @@
       "code": 0,
       "status": "passed",
       "application_error": false,
-      "stdout_preview": "{\n  \"success\": true,\n  \"data\": [\n    {\n      \"id\": \"559651\",\n      \"question\": \"Xi Jinping out before 2027?\",\n      \"conditionId\": \"0xa467b14d51f01b957109d9cbb1d6c124fab2a089d52ed8f471d23c2812e743b7\",\n      \"slug\": \"xi-jinping-out-before-2027\",\n      \"resolutionSource\": \"\",\n      \"endDate\": \"2027-01-01T04:59:00Z\",\n      \"liquidity\": \"360484.13216\",\n      \"startDate\": \"2025-07-03T20:37:00.228Z\",\n  ",
+      "stdout_preview": "{\n  \"success\": true,\n  \"data\": [\n    {\n      \"id\": \"559651\",\n      \"question\": \"Xi Jinping out before 2027?\",\n      \"conditionId\": \"0xa467b14d51f01b957109d9cbb1d6c124fab2a089d52ed8f471d23c2812e743b7\",\n      \"slug\": \"xi-jinping-out-before-2027\",\n      \"resolutionSource\": \"\",\n      \"endDate\": \"2027-01-01T04:59:00Z\",\n      \"liquidity\": \"437318.05397\",\n      \"startDate\": \"2025-07-03T20:37:00.228Z\",\n  ",
       "stderr_preview": ""
     },
     {
@@ -246,7 +246,7 @@
       "code": 0,
       "status": "passed",
       "application_error": false,
-      "stdout_preview": "{\n  \"tweets\": [\n    {\n      \"type\": \"tweet\",\n      \"id\": \"2130515067678699762\",\n      \"url\": \"https://x.com/CarGuyTimes/status/2130515067678699762\",\n      \"twitterUrl\": \"https://twitter.com/CarGuyTimes/status/2130515067678699762\",\n      \"text\": \"OpenAIとAnthropicは、安価な中国製モデルへの大規模な移行によって脅かされている\\nhttps://t.co/IYupRbZKBm\",\n      \"source\": \"\",\n      \"retweetCount\": 0,\n      \"replyCount\": 0,\n      \"likeC",
+      "stdout_preview": "{\n  \"tweets\": [\n    {\n      \"type\": \"tweet\",\n      \"id\": \"2130941270470299688\",\n      \"url\": \"https://x.com/LiberalGr/status/2130941270470299688\",\n      \"twitterUrl\": \"https://twitter.com/LiberalGr/status/2130941270470299688\",\n      \"text\": \"OpenAI: Πόσο ρεύμα και νερό καταναλώνει κάθε αίτημα στο ChatGPT\\n\\nhttps://t.co/zU4IA5ZyWs\",\n      \"source\": \"\",\n      \"retweetCount\": 0,\n      \"replyCount\": ",
       "stderr_preview": ""
     },
     {
@@ -262,7 +262,7 @@
       "code": 0,
       "status": "passed",
       "application_error": false,
-      "stdout_preview": "{\n  \"search_metadata\": {\n    \"id\": \"search_WDz0ZKeWNOc65B3m1kQyABpo\",\n    \"status\": \"Success\",\n    \"created_at\": \"2026-12-09T04:10:10Z\",\n    \"request_time_taken\": 2.26,\n    \"parsing_time_taken\": 0.03,\n    \"total_time_taken\": 2.3,\n    \"request_url\": \"https://www.youtube.com/results?search_query=OpenAI&gl=US&hl=en\",\n    \"html_url\": \"https://www.searchapi.io/api/v1/searches/search_WDz0ZKeWNOc65B3m1kQ",
+      "stdout_preview": "{\n  \"search_metadata\": {\n    \"id\": \"search_XJELrMkzrOF3mzBO8k2PNQw7\",\n    \"status\": \"Success\",\n    \"created_at\": \"2026-12-10T08:22:55Z\",\n    \"request_time_taken\": 0.77,\n    \"parsing_time_taken\": 0.05,\n    \"total_time_taken\": 0.82,\n    \"request_url\": \"https://www.youtube.com/results?search_query=OpenAI&gl=US&hl=en\",\n    \"html_url\": \"https://www.searchapi.io/api/v1/searches/search_XJELrMkzrOF3mzBO8k",
       "stderr_preview": ""
     },
     {
@@ -280,7 +280,7 @@
       "code": 0,
       "status": "passed",
       "application_error": false,
-      "stdout_preview": "{\n  \"id\": \"ZrxndS7ldUNaR-isK5FAYA\",\n  \"results\": [\n    {\n      \"title\": \"OpenAI News\",\n      \"link\": \"https://openai.com/news/\",\n      \"snippet\": \"All ; Tracing the impact of a single vulnerability — Cover. Scaling a coordinated response to critical vulnerabilities ; Millennium expands access to OpenAI ...\"\n    }\n  ]\n}\n",
+      "stdout_preview": "{\n  \"id\": \"MW7E8uJtkYhXWl3uC3Hf-w\",\n  \"results\": [\n    {\n      \"title\": \"OpenAI News\",\n      \"link\": \"https://openai.com/news/\",\n      \"snippet\": \"Violence interventions in ChatGPT — cover. Preventing violence-related harm in ChatGPT. Safety and Alignment ; How Mazda and OpenAI are rethinking automotive ...\"\n    }\n  ]\n}\n",
       "stderr_preview": ""
     },
     {
@@ -297,7 +297,7 @@
       "code": 0,
       "status": "passed",
       "application_error": false,
-      "stdout_preview": "{\n  \"success\": true,\n  \"data\": [\n    {\n      \"id\": \"559651\",\n      \"question\": \"Xi Jinping out before 2027?\",\n      \"conditionId\": \"0xa467b14d51f01b957109d9cbb1d6c124fab2a089d52ed8f471d23c2812e743b7\",\n      \"slug\": \"xi-jinping-out-before-2027\",\n      \"resolutionSource\": \"\",\n      \"endDate\": \"2027-01-01T04:59:00Z\",\n      \"liquidity\": \"360484.13216\",\n      \"startDate\": \"2025-07-03T20:37:00.228Z\",\n  ",
+      "stdout_preview": "{\n  \"success\": true,\n  \"data\": [\n    {\n      \"id\": \"559651\",\n      \"question\": \"Xi Jinping out before 2027?\",\n      \"conditionId\": \"0xa467b14d51f01b957109d9cbb1d6c124fab2a089d52ed8f471d23c2812e743b7\",\n      \"slug\": \"xi-jinping-out-before-2027\",\n      \"resolutionSource\": \"\",\n      \"endDate\": \"2027-01-01T04:59:00Z\",\n      \"liquidity\": \"437318.05397\",\n      \"startDate\": \"2025-07-03T20:37:00.228Z\",\n  ",
       "stderr_preview": ""
     },
     {
