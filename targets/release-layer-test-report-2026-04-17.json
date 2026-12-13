@@ -28,7 +28,7 @@
       "code": 0,
       "status": "passed",
       "application_error": false,
-      "stdout_preview": "{\n  \"tweets\": [\n    {\n      \"type\": \"tweet\",\n      \"id\": \"2131693371655634945\",\n      \"url\": \"https://x.com/nogetoff/status/2131693371655634945\",\n      \"twitterUrl\": \"https://twitter.com/nogetoff/status/2131693371655634945\",\n      \"text\": \"ChatGPT不给你用，但做机器离不开你，这算啥关系？\\n\\nOpenAI在中国大陆开了第一家子公司。名字叫傲联（上海）供应链管理有限公司，10月12日在上海自贸区注册，注册资本50万元。\\n\\n50万。什么概念？它去年收购苹果前设计主管Jony Ive的硬件公司，花了65亿美元。到上海开公司，注册资本就50万人民币，",
+      "stdout_preview": "{\n  \"tweets\": [\n    {\n      \"type\": \"tweet\",\n      \"id\": \"2132022959850348745\",\n      \"url\": \"https://x.com/junaid_mohana/status/2132022959850348745\",\n      \"twitterUrl\": \"https://twitter.com/junaid_mohana/status/2132022959850348745\",\n      \"text\": \"GPT-6.3 Astra vs Claude Fable 5.2 on Terminal-Bench 4.1 (OpenAI's numbers):\\n\\n67.3% vs 65.8%\\n\\nOnly 1.5 points apart, but OpenAI says Astra does it ",
       "stderr_preview": ""
     },
     {
@@ -44,7 +44,7 @@
       "code": 0,
       "status": "passed",
       "application_error": false,
-      "stdout_preview": "{\n  \"search_metadata\": {\n    \"id\": \"search_G6ZMRV4jp7tYObZbwk2X071E\",\n    \"status\": \"Success\",\n    \"created_at\": \"2026-12-12T10:11:25Z\",\n    \"request_time_taken\": 0.83,\n    \"parsing_time_taken\": 0.05,\n    \"total_time_taken\": 0.88,\n    \"request_url\": \"https://www.youtube.com/results?search_query=OpenAI&gl=US&hl=en\",\n    \"html_url\": \"https://www.searchapi.io/api/v1/searches/search_G6ZMRV4jp7tYObZbwk",
+      "stdout_preview": "{\n  \"search_metadata\": {\n    \"id\": \"search_JoY68Me7qNsgBP7zpv0axRVb\",\n    \"status\": \"Success\",\n    \"created_at\": \"2026-12-13T08:01:06Z\",\n    \"request_time_taken\": 1.32,\n    \"parsing_time_taken\": 0.2,\n    \"total_time_taken\": 1.52,\n    \"request_url\": \"https://www.youtube.com/results?search_query=OpenAI&gl=US&hl=en\",\n    \"html_url\": \"https://www.searchapi.io/api/v1/searches/search_JoY68Me7qNsgBP7zpv0",
       "stderr_preview": ""
     },
     {
@@ -62,7 +62,7 @@
       "code": 0,
       "status": "passed",
       "application_error": false,
-      "stdout_preview": "{\n  \"id\": \"Hnia-2xBmfqzssn2vRqWyw\",\n  \"results\": [\n    {\n      \"title\": \"OpenAI Prepares Powerful New ChatGPT Model - DevX\",\n      \"link\": \"https://www.devx.com/daily-news/openai-prepares-powerful-new-chatgpt-model/\",\n      \"snippet\": \"OpenAI is preparing to release a powerful new model for ChatGPT, New versions may improve reasoning, coding, writing, image analysis, or other ...\"\n    }\n  ]\n}\n",
+      "stdout_preview": "{\n  \"id\": \"aGkT0cIh57nhiWnGyZKOlw\",\n  \"results\": [\n    {\n      \"title\": \"LIVE  AI News Today: GPT-6.1 Terra, Anthropic IPO & AI Science Mysteries\",\n      \"link\": \"https://www.youtube.com/watch?v=me33qu9gN6U\",\n      \"snippet\": \"OpenAI's Half-Price GPT-6.1 Terra, Anthropic's IPO & AI Solves 3 Science Mysteries\\\" New video + Short daily at 3 PM ET\"\n    }\n  ]\n}\n",
       "stderr_preview": ""
     },
     {
@@ -79,7 +79,7 @@
       "code": 0,
       "status": "passed",
       "application_error": false,
-      "stdout_preview": "{\n  \"success\": true,\n  \"data\": [\n    {\n      \"id\": \"559651\",\n      \"question\": \"Xi Jinping out before 2027?\",\n      \"conditionId\": \"0xa467b14d51f01b957109d9cbb1d6c124fab2a089d52ed8f471d23c2812e743b7\",\n      \"slug\": \"xi-jinping-out-before-2027\",\n      \"resolutionSource\": \"\",\n      \"endDate\": \"2027-01-01T04:59:00Z\",\n      \"liquidity\": \"549939.52846\",\n      \"startDate\": \"2025-07-03T20:37:00.228Z\",\n  ",
+      "stdout_preview": "{\n  \"success\": true,\n  \"data\": [\n    {\n      \"id\": \"559651\",\n      \"question\": \"Xi Jinping out before 2027?\",\n      \"conditionId\": \"0xa467b14d51f01b957109d9cbb1d6c124fab2a089d52ed8f471d23c2812e743b7\",\n      \"slug\": \"xi-jinping-out-before-2027\",\n      \"resolutionSource\": \"\",\n      \"endDate\": \"2027-01-01T04:59:00Z\",\n      \"liquidity\": \"524015.14286\",\n      \"startDate\": \"2025-07-03T20:37:00.228Z\",\n  ",
       "stderr_preview": ""
     },
     {
@@ -141,7 +141,7 @@
       "code": 0,
       "status": "passed",
       "application_error": false,
-      "stdout_preview": "{\n  \"tweets\": [\n    {\n      \"type\": \"tweet\",\n      \"id\": \"2131693383240298901\",\n      \"url\": \"https://x.com/Livvux/status/2131693383240298901\",\n      \"twitterUrl\": \"https://twitter.com/Livvux/status/2131693383240298901\",\n      \"text\": \"@mark_k @OpenAI Isnt it already?\",\n      \"source\": \"\",\n      \"retweetCount\": 0,\n      \"replyCount\": 0,\n      \"likeCount\": 0,\n      \"quoteCount\": 0,\n      \"viewCount",
+      "stdout_preview": "{\n  \"tweets\": [\n    {\n      \"type\": \"tweet\",\n      \"id\": \"2132023024555635183\",\n      \"url\": \"https://x.com/SparkleKvng/status/2132023024555635183\",\n      \"twitterUrl\": \"https://twitter.com/SparkleKvng/status/2132023024555635183\",\n      \"text\": \"OpenAI just launched GPT-6.3 Astra, with 3x more usage on paid plans than GPT-6.2 Astra. A month after a lukewarm launch, this is their comeback attempt. ",
       "stderr_preview": ""
     },
     {
@@ -159,7 +159,7 @@
       "code": 0,
       "status": "passed",
       "application_error": false,
-      "stdout_preview": "{\n  \"search_metadata\": {\n    \"id\": \"search_MG6OPWeEVjFdm5GXY4jR8w7N\",\n    \"status\": \"Success\",\n    \"created_at\": \"2026-12-12T10:11:34Z\",\n    \"request_time_taken\": 2.75,\n    \"parsing_time_taken\": 0.08,\n    \"total_time_taken\": 2.84,\n    \"request_url\": \"https://www.youtube.com/results?search_query=OpenAI&gl=US&hl=en\",\n    \"html_url\": \"https://www.searchapi.io/api/v1/searches/search_MG6OPWeEVjFdm5GXY4",
+      "stdout_preview": "{\n  \"search_metadata\": {\n    \"id\": \"search_G6ZMRV4jp7tYNJojpk2X071E\",\n    \"status\": \"Success\",\n    \"created_at\": \"2026-12-13T08:01:19Z\",\n    \"request_time_taken\": 2.29,\n    \"parsing_time_taken\": 0.04,\n    \"total_time_taken\": 2.33,\n    \"request_url\": \"https://www.youtube.com/results?search_query=OpenAI&gl=US&hl=en\",\n    \"html_url\": \"https://www.searchapi.io/api/v1/searches/search_G6ZMRV4jp7tYNJojpk",
       "stderr_preview": ""
     },
     {
@@ -179,7 +179,7 @@
       "code": 0,
       "status": "passed",
       "application_error": false,
-      "stdout_preview": "{\n  \"id\": \"QnwbvMRo_ySr6dcEk_5aDA\",\n  \"results\": [\n    {\n      \"title\": \"OpenAI Prepares Powerful New ChatGPT Model - DevX\",\n      \"link\": \"https://www.devx.com/daily-news/openai-prepares-powerful-new-chatgpt-model/\",\n      \"snippet\": \"OpenAI is preparing to release a powerful new model for ChatGPT, New versions may improve reasoning, coding, writing, image analysis, or other ...\"\n    }\n  ]\n}\n",
+      "stdout_preview": "{\n  \"id\": \"ruyAhdbCZqVn7M2qLZVICQ\",\n  \"results\": [\n    {\n      \"title\": \"LIVE  AI News Today: GPT-6.1 Terra, Anthropic IPO & AI Science Mysteries\",\n      \"link\": \"https://www.youtube.com/watch?v=me33qu9gN6U\",\n      \"snippet\": \"OpenAI's Half-Price GPT-6.1 Terra, Anthropic's IPO & AI Solves 3 Science Mysteries\\\" New video + Short daily at 3 PM ET\"\n    }\n  ]\n}\n",
       "stderr_preview": ""
     },
     {
@@ -198,7 +198,7 @@
       "code": 0,
       "status": "passed",
       "application_error": false,
-      "stdout_preview": "{\n  \"success\": true,\n  \"data\": [\n    {\n      \"id\": \"559651\",\n      \"question\": \"Xi Jinping out before 2027?\",\n      \"conditionId\": \"0xa467b14d51f01b957109d9cbb1d6c124fab2a089d52ed8f471d23c2812e743b7\",\n      \"slug\": \"xi-jinping-out-before-2027\",\n      \"resolutionSource\": \"\",\n      \"endDate\": \"2027-01-01T04:59:00Z\",\n      \"liquidity\": \"549939.52846\",\n      \"startDate\": \"2025-07-03T20:37:00.228Z\",\n  ",
+      "stdout_preview": "{\n  \"success\": true,\n  \"data\": [\n    {\n      \"id\": \"559651\",\n      \"question\": \"Xi Jinping out before 2027?\",\n      \"conditionId\": \"0xa467b14d51f01b957109d9cbb1d6c124fab2a089d52ed8f471d23c2812e743b7\",\n      \"slug\": \"xi-jinping-out-before-2027\",\n      \"resolutionSource\": \"\",\n      \"endDate\": \"2027-01-01T04:59:00Z\",\n      \"liquidity\": \"524015.14286\",\n      \"startDate\": \"2025-07-03T20:37:00.228Z\",\n  ",
       "stderr_preview": ""
     },
     {
@@ -246,7 +246,7 @@
       "code": 0,
       "status": "passed",
       "application_error": false,
-      "stdout_preview": "{\n  \"tweets\": [\n    {\n      \"type\": \"tweet\",\n      \"id\": \"2131693421958164865\",\n      \"url\": \"https://x.com/mapte_fireball/status/2131693421958164865\",\n      \"twitterUrl\": \"https://twitter.com/mapte_fireball/status/2131693421958164865\",\n      \"text\": \"▼OpenAI公式\\nhttps://t.co/AAN6U1NkWw\\n\\n▼利用ログによる3.05倍の利用効率の検証\\nhttps://t.co/7LHOoDxjdY\\n\\n▼10以上のエージェントの並列稼働報告\\nhttps://t.co/rw6LvcluUn\\n\\n▼Claudeとの実用面",
+      "stdout_preview": "{\n  \"tweets\": [\n    {\n      \"type\": \"tweet\",\n      \"id\": \"2132023024555635183\",\n      \"url\": \"https://x.com/SparkleKvng/status/2132023024555635183\",\n      \"twitterUrl\": \"https://twitter.com/SparkleKvng/status/2132023024555635183\",\n      \"text\": \"OpenAI just launched GPT-6.3 Astra, with 3x more usage on paid plans than GPT-6.2 Astra. A month after a lukewarm launch, this is their comeback attempt. ",
       "stderr_preview": ""
     },
     {
@@ -262,7 +262,7 @@
       "code": 0,
       "status": "passed",
       "application_error": false,
-      "stdout_preview": "{\n  \"search_metadata\": {\n    \"id\": \"search_p1LMWreyyWINDGMRKeZYDKaP\",\n    \"status\": \"Success\",\n    \"created_at\": \"2026-12-12T10:11:42Z\",\n    \"request_time_taken\": 2.67,\n    \"parsing_time_taken\": 0.02,\n    \"total_time_taken\": 2.7,\n    \"request_url\": \"https://www.youtube.com/results?search_query=OpenAI&gl=US&hl=en\",\n    \"html_url\": \"https://www.searchapi.io/api/v1/searches/search_p1LMWreyyWINDGMRKeZ",
+      "stdout_preview": "{\n  \"search_metadata\": {\n    \"id\": \"search_b65xNDvgndH7xO2A748d73q0\",\n    \"status\": \"Success\",\n    \"created_at\": \"2026-12-13T08:01:29Z\",\n    \"request_time_taken\": 2.66,\n    \"parsing_time_taken\": 0.03,\n    \"total_time_taken\": 2.68,\n    \"request_url\": \"https://www.youtube.com/results?search_query=OpenAI&gl=US&hl=en\",\n    \"html_url\": \"https://www.searchapi.io/api/v1/searches/search_b65xNDvgndH7xO2A74",
       "stderr_preview": ""
     },
     {
@@ -280,7 +280,7 @@
       "code": 0,
       "status": "passed",
       "application_error": false,
-      "stdout_preview": "{\n  \"id\": \"bo2OCAgG-sYgpMhelyfJ5g\",\n  \"results\": [\n    {\n      \"title\": \"OpenAI Prepares Powerful New ChatGPT Model - DevX\",\n      \"link\": \"https://www.devx.com/daily-news/openai-prepares-powerful-new-chatgpt-model/\",\n      \"snippet\": \"OpenAI is preparing to release a powerful new model for ChatGPT, New versions may improve reasoning, coding, writing, image analysis, or other ...\"\n    }\n  ]\n}\n",
+      "stdout_preview": "{\n  \"id\": \"mIpl5BMEKdDVFxB8dTvjww\",\n  \"results\": [\n    {\n      \"title\": \"LIVE  AI News Today: GPT-6.1 Terra, Anthropic IPO & AI Science Mysteries\",\n      \"link\": \"https://www.youtube.com/watch?v=me33qu9gN6U\",\n      \"snippet\": \"OpenAI's Half-Price GPT-6.1 Terra, Anthropic's IPO & AI Solves 3 Science Mysteries\\\" New video + Short daily at 3 PM ET\"\n    }\n  ]\n}\n",
       "stderr_preview": ""
     },
     {
@@ -297,7 +297,7 @@
       "code": 0,
       "status": "passed",
       "application_error": false,
-      "stdout_preview": "{\n  \"success\": true,\n  \"data\": [\n    {\n      \"id\": \"559651\",\n      \"question\": \"Xi Jinping out before 2027?\",\n      \"conditionId\": \"0xa467b14d51f01b957109d9cbb1d6c124fab2a089d52ed8f471d23c2812e743b7\",\n      \"slug\": \"xi-jinping-out-before-2027\",\n      \"resolutionSource\": \"\",\n      \"endDate\": \"2027-01-01T04:59:00Z\",\n      \"liquidity\": \"549939.52846\",\n      \"startDate\": \"2025-07-03T20:37:00.228Z\",\n  ",
+      "stdout_preview": "{\n  \"success\": true,\n  \"data\": [\n    {\n      \"id\": \"559651\",\n      \"question\": \"Xi Jinping out before 2027?\",\n      \"conditionId\": \"0xa467b14d51f01b957109d9cbb1d6c124fab2a089d52ed8f471d23c2812e743b7\",\n      \"slug\": \"xi-jinping-out-before-2027\",\n      \"resolutionSource\": \"\",\n      \"endDate\": \"2027-01-01T04:59:00Z\",\n      \"liquidity\": \"524015.14286\",\n      \"startDate\": \"2025-07-03T20:37:00.228Z\",\n  ",
       "stderr_preview": ""
     },
     {
