@@ -28,7 +28,7 @@
       "code": 0,
       "status": "passed",
       "application_error": false,
-      "stdout_preview": "{\n  \"tweets\": [\n    {\n      \"type\": \"tweet\",\n      \"id\": \"2132022959850348745\",\n      \"url\": \"https://x.com/junaid_mohana/status/2132022959850348745\",\n      \"twitterUrl\": \"https://twitter.com/junaid_mohana/status/2132022959850348745\",\n      \"text\": \"GPT-6.3 Astra vs Claude Fable 5.2 on Terminal-Bench 4.1 (OpenAI's numbers):\\n\\n67.3% vs 65.8%\\n\\nOnly 1.5 points apart, but OpenAI says Astra does it ",
+      "stdout_preview": "{\n  \"tweets\": [\n    {\n      \"type\": \"tweet\",\n      \"id\": \"2132394855095750681\",\n      \"url\": \"https://x.com/jing548799/status/2132394855095750681\",\n      \"twitterUrl\": \"https://twitter.com/jing548799/status/2132394855095750681\",\n      \"text\": \"OpenAI 说 GPT-6.3 Astra 的用量是早期 Astra 的 3 倍，这几天几份实测却给出了不一样的结果。\\n\\nSemiAnalysis 发实测，说确实是 3 倍：ChatGPT Pro 200 的月用量上限按 API 价格折算，从 6.2 Astra 时的 3,538 美元升到了 10,474",
       "stderr_preview": ""
     },
     {
@@ -44,7 +44,7 @@
       "code": 0,
       "status": "passed",
       "application_error": false,
-      "stdout_preview": "{\n  \"search_metadata\": {\n    \"id\": \"search_JoY68Me7qNsgBP7zpv0axRVb\",\n    \"status\": \"Success\",\n    \"created_at\": \"2026-12-13T08:01:06Z\",\n    \"request_time_taken\": 1.32,\n    \"parsing_time_taken\": 0.2,\n    \"total_time_taken\": 1.52,\n    \"request_url\": \"https://www.youtube.com/results?search_query=OpenAI&gl=US&hl=en\",\n    \"html_url\": \"https://www.searchapi.io/api/v1/searches/search_JoY68Me7qNsgBP7zpv0",
+      "stdout_preview": "{\n  \"search_metadata\": {\n    \"id\": \"search_1r3VbxvXpgtrnnwnWvB26gOP\",\n    \"status\": \"Success\",\n    \"created_at\": \"2026-12-14T08:39:04Z\",\n    \"request_time_taken\": 1.89,\n    \"parsing_time_taken\": 0.17,\n    \"total_time_taken\": 2.06,\n    \"request_url\": \"https://www.youtube.com/results?search_query=OpenAI&gl=US&hl=en\",\n    \"html_url\": \"https://www.searchapi.io/api/v1/searches/search_1r3VbxvXpgtrnnwnWv",
       "stderr_preview": ""
     },
     {
@@ -62,7 +62,7 @@
       "code": 0,
       "status": "passed",
       "application_error": false,
-      "stdout_preview": "{\n  \"id\": \"aGkT0cIh57nhiWnGyZKOlw\",\n  \"results\": [\n    {\n      \"title\": \"LIVE  AI News Today: GPT-6.1 Terra, Anthropic IPO & AI Science Mysteries\",\n      \"link\": \"https://www.youtube.com/watch?v=me33qu9gN6U\",\n      \"snippet\": \"OpenAI's Half-Price GPT-6.1 Terra, Anthropic's IPO & AI Solves 3 Science Mysteries\\\" New video + Short daily at 3 PM ET\"\n    }\n  ]\n}\n",
+      "stdout_preview": "{\n  \"id\": \"dZKVblrxgA81agDo_fA16g\",\n  \"results\": [\n    {\n      \"title\": \"OpenAI launches self-serve ad platform\",\n      \"link\": \"https://www.youtube.com/watch?v=7aHBswpbOwk\",\n      \"snippet\": \"AI Top News explainer: OpenAI launches self-serve ad platform Source-backed explainer: what happened in the lead AI story ...\"\n    }\n  ]\n}\n",
       "stderr_preview": ""
     },
     {
@@ -79,7 +79,7 @@
       "code": 0,
       "status": "passed",
       "application_error": false,
-      "stdout_preview": "{\n  \"success\": true,\n  \"data\": [\n    {\n      \"id\": \"559651\",\n      \"question\": \"Xi Jinping out before 2027?\",\n      \"conditionId\": \"0xa467b14d51f01b957109d9cbb1d6c124fab2a089d52ed8f471d23c2812e743b7\",\n      \"slug\": \"xi-jinping-out-before-2027\",\n      \"resolutionSource\": \"\",\n      \"endDate\": \"2027-01-01T04:59:00Z\",\n      \"liquidity\": \"524015.14286\",\n      \"startDate\": \"2025-07-03T20:37:00.228Z\",\n  ",
+      "stdout_preview": "{\n  \"success\": true,\n  \"data\": [\n    {\n      \"id\": \"559651\",\n      \"question\": \"Xi Jinping out before 2027?\",\n      \"conditionId\": \"0xa467b14d51f01b957109d9cbb1d6c124fab2a089d52ed8f471d23c2812e743b7\",\n      \"slug\": \"xi-jinping-out-before-2027\",\n      \"resolutionSource\": \"\",\n      \"endDate\": \"2027-01-01T04:59:00Z\",\n      \"liquidity\": \"492713.92711\",\n      \"startDate\": \"2025-07-03T20:37:00.228Z\",\n  ",
       "stderr_preview": ""
     },
     {
@@ -141,7 +141,7 @@
       "code": 0,
       "status": "passed",
       "application_error": false,
-      "stdout_preview": "{\n  \"tweets\": [\n    {\n      \"type\": \"tweet\",\n      \"id\": \"2132023024555635183\",\n      \"url\": \"https://x.com/SparkleKvng/status/2132023024555635183\",\n      \"twitterUrl\": \"https://twitter.com/SparkleKvng/status/2132023024555635183\",\n      \"text\": \"OpenAI just launched GPT-6.3 Astra, with 3x more usage on paid plans than GPT-6.2 Astra. A month after a lukewarm launch, this is their comeback attempt. ",
+      "stdout_preview": "{\n  \"tweets\": [\n    {\n      \"type\": \"tweet\",\n      \"id\": \"2132394916831477984\",\n      \"url\": \"https://x.com/RFAChinese/status/2132394916831477984\",\n      \"twitterUrl\": \"https://twitter.com/RFAChinese/status/2132394916831477984\",\n      \"text\": \"Anthropic和OpenAI的披露仅在几十人的小范围内分享，却迅速促使各科技公司和政府机构着手紧急加固基础安全系统。这还加剧了美国与中国争夺人工智能优势的激烈竞赛，并重新点燃了一场长达数十年的争论：情报机构——尤其是国家安全局(NSA)——是否应当对加密技术的发展施加控制。\\n https://t.co/7",
       "stderr_preview": ""
     },
     {
@@ -159,7 +159,7 @@
       "code": 0,
       "status": "passed",
       "application_error": false,
-      "stdout_preview": "{\n  \"search_metadata\": {\n    \"id\": \"search_G6ZMRV4jp7tYNJojpk2X071E\",\n    \"status\": \"Success\",\n    \"created_at\": \"2026-12-13T08:01:19Z\",\n    \"request_time_taken\": 2.29,\n    \"parsing_time_taken\": 0.04,\n    \"total_time_taken\": 2.33,\n    \"request_url\": \"https://www.youtube.com/results?search_query=OpenAI&gl=US&hl=en\",\n    \"html_url\": \"https://www.searchapi.io/api/v1/searches/search_G6ZMRV4jp7tYNJojpk",
+      "stdout_preview": "{\n  \"search_metadata\": {\n    \"id\": \"search_MG6OPWeEVjFdPPlEl4jR8w7N\",\n    \"status\": \"Success\",\n    \"created_at\": \"2026-12-14T08:39:13Z\",\n    \"request_time_taken\": 1.41,\n    \"parsing_time_taken\": 0.05,\n    \"total_time_taken\": 1.46,\n    \"request_url\": \"https://www.youtube.com/results?search_query=OpenAI&gl=US&hl=en\",\n    \"html_url\": \"https://www.searchapi.io/api/v1/searches/search_MG6OPWeEVjFdPPlEl4",
       "stderr_preview": ""
     },
     {
@@ -179,7 +179,7 @@
       "code": 0,
       "status": "passed",
       "application_error": false,
-      "stdout_preview": "{\n  \"id\": \"ruyAhdbCZqVn7M2qLZVICQ\",\n  \"results\": [\n    {\n      \"title\": \"LIVE  AI News Today: GPT-6.1 Terra, Anthropic IPO & AI Science Mysteries\",\n      \"link\": \"https://www.youtube.com/watch?v=me33qu9gN6U\",\n      \"snippet\": \"OpenAI's Half-Price GPT-6.1 Terra, Anthropic's IPO & AI Solves 3 Science Mysteries\\\" New video + Short daily at 3 PM ET\"\n    }\n  ]\n}\n",
+      "stdout_preview": "{\n  \"id\": \"uc4_shLwGWLUEawnSO-UtA\",\n  \"results\": [\n    {\n      \"title\": \"OpenAI launches self-serve ad platform\",\n      \"link\": \"https://www.youtube.com/watch?v=7aHBswpbOwk\",\n      \"snippet\": \"AI Top News explainer: OpenAI launches self-serve ad platform Source-backed explainer: what happened in the lead AI story ...\"\n    }\n  ]\n}\n",
       "stderr_preview": ""
     },
     {
@@ -198,7 +198,7 @@
       "code": 0,
       "status": "passed",
       "application_error": false,
-      "stdout_preview": "{\n  \"success\": true,\n  \"data\": [\n    {\n      \"id\": \"559651\",\n      \"question\": \"Xi Jinping out before 2027?\",\n      \"conditionId\": \"0xa467b14d51f01b957109d9cbb1d6c124fab2a089d52ed8f471d23c2812e743b7\",\n      \"slug\": \"xi-jinping-out-before-2027\",\n      \"resolutionSource\": \"\",\n      \"endDate\": \"2027-01-01T04:59:00Z\",\n      \"liquidity\": \"524015.14286\",\n      \"startDate\": \"2025-07-03T20:37:00.228Z\",\n  ",
+      "stdout_preview": "{\n  \"success\": true,\n  \"data\": [\n    {\n      \"id\": \"559651\",\n      \"question\": \"Xi Jinping out before 2027?\",\n      \"conditionId\": \"0xa467b14d51f01b957109d9cbb1d6c124fab2a089d52ed8f471d23c2812e743b7\",\n      \"slug\": \"xi-jinping-out-before-2027\",\n      \"resolutionSource\": \"\",\n      \"endDate\": \"2027-01-01T04:59:00Z\",\n      \"liquidity\": \"492713.92711\",\n      \"startDate\": \"2025-07-03T20:37:00.228Z\",\n  ",
       "stderr_preview": ""
     },
     {
@@ -246,7 +246,7 @@
       "code": 0,
       "status": "passed",
       "application_error": false,
-      "stdout_preview": "{\n  \"tweets\": [\n    {\n      \"type\": \"tweet\",\n      \"id\": \"2132023024555635183\",\n      \"url\": \"https://x.com/SparkleKvng/status/2132023024555635183\",\n      \"twitterUrl\": \"https://twitter.com/SparkleKvng/status/2132023024555635183\",\n      \"text\": \"OpenAI just launched GPT-6.3 Astra, with 3x more usage on paid plans than GPT-6.2 Astra. A month after a lukewarm launch, this is their comeback attempt. ",
+      "stdout_preview": "{\n  \"tweets\": [\n    {\n      \"type\": \"tweet\",\n      \"id\": \"2132394916831477984\",\n      \"url\": \"https://x.com/RFAChinese/status/2132394916831477984\",\n      \"twitterUrl\": \"https://twitter.com/RFAChinese/status/2132394916831477984\",\n      \"text\": \"Anthropic和OpenAI的披露仅在几十人的小范围内分享，却迅速促使各科技公司和政府机构着手紧急加固基础安全系统。这还加剧了美国与中国争夺人工智能优势的激烈竞赛，并重新点燃了一场长达数十年的争论：情报机构——尤其是国家安全局(NSA)——是否应当对加密技术的发展施加控制。\\n https://t.co/7",
       "stderr_preview": ""
     },
     {
@@ -262,7 +262,7 @@
       "code": 0,
       "status": "passed",
       "application_error": false,
-      "stdout_preview": "{\n  \"search_metadata\": {\n    \"id\": \"search_b65xNDvgndH7xO2A748d73q0\",\n    \"status\": \"Success\",\n    \"created_at\": \"2026-12-13T08:01:29Z\",\n    \"request_time_taken\": 2.66,\n    \"parsing_time_taken\": 0.03,\n    \"total_time_taken\": 2.68,\n    \"request_url\": \"https://www.youtube.com/results?search_query=OpenAI&gl=US&hl=en\",\n    \"html_url\": \"https://www.searchapi.io/api/v1/searches/search_b65xNDvgndH7xO2A74",
+      "stdout_preview": "{\n  \"search_metadata\": {\n    \"id\": \"search_1g3L6weL3bSJww8XmkpaP2rB\",\n    \"status\": \"Success\",\n    \"created_at\": \"2026-12-14T08:39:22Z\",\n    \"request_time_taken\": 1.68,\n    \"parsing_time_taken\": 0.12,\n    \"total_time_taken\": 1.8,\n    \"request_url\": \"https://www.youtube.com/results?search_query=OpenAI&gl=US&hl=en\",\n    \"html_url\": \"https://www.searchapi.io/api/v1/searches/search_1g3L6weL3bSJww8Xmkp",
       "stderr_preview": ""
     },
     {
@@ -280,7 +280,7 @@
       "code": 0,
       "status": "passed",
       "application_error": false,
-      "stdout_preview": "{\n  \"id\": \"mIpl5BMEKdDVFxB8dTvjww\",\n  \"results\": [\n    {\n      \"title\": \"LIVE  AI News Today: GPT-6.1 Terra, Anthropic IPO & AI Science Mysteries\",\n      \"link\": \"https://www.youtube.com/watch?v=me33qu9gN6U\",\n      \"snippet\": \"OpenAI's Half-Price GPT-6.1 Terra, Anthropic's IPO & AI Solves 3 Science Mysteries\\\" New video + Short daily at 3 PM ET\"\n    }\n  ]\n}\n",
+      "stdout_preview": "{\n  \"id\": \"PFIQbp9lA5MBoGkqJELA4g\",\n  \"results\": [\n    {\n      \"title\": \"OpenAI launches self-serve ad platform\",\n      \"link\": \"https://www.youtube.com/watch?v=7aHBswpbOwk\",\n      \"snippet\": \"AI Top News explainer: OpenAI launches self-serve ad platform Source-backed explainer: what happened in the lead AI story ...\"\n    }\n  ]\n}\n",
       "stderr_preview": ""
     },
     {
@@ -297,7 +297,7 @@
       "code": 0,
       "status": "passed",
       "application_error": false,
-      "stdout_preview": "{\n  \"success\": true,\n  \"data\": [\n    {\n      \"id\": \"559651\",\n      \"question\": \"Xi Jinping out before 2027?\",\n      \"conditionId\": \"0xa467b14d51f01b957109d9cbb1d6c124fab2a089d52ed8f471d23c2812e743b7\",\n      \"slug\": \"xi-jinping-out-before-2027\",\n      \"resolutionSource\": \"\",\n      \"endDate\": \"2027-01-01T04:59:00Z\",\n      \"liquidity\": \"524015.14286\",\n      \"startDate\": \"2025-07-03T20:37:00.228Z\",\n  ",
+      "stdout_preview": "{\n  \"success\": true,\n  \"data\": [\n    {\n      \"id\": \"559651\",\n      \"question\": \"Xi Jinping out before 2027?\",\n      \"conditionId\": \"0xa467b14d51f01b957109d9cbb1d6c124fab2a089d52ed8f471d23c2812e743b7\",\n      \"slug\": \"xi-jinping-out-before-2027\",\n      \"resolutionSource\": \"\",\n      \"endDate\": \"2027-01-01T04:59:00Z\",\n      \"liquidity\": \"492713.92711\",\n      \"startDate\": \"2025-07-03T20:37:00.228Z\",\n  ",
       "stderr_preview": ""
     },
     {
