@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T08:40:58.415277+00:00",
+  "generated_at": "2026-12-15T14:46:08.172564+00:00",
   "artifacts": {
     "plugin:aisa-multi-search-engine-plugin": {
       "key": "plugin:aisa-multi-search-engine-plugin",
@@ -4071,8 +4071,8 @@
       "version": "1.0.3",
       "path": "clawhub-release/aisa-tavily-search",
       "status": "published",
-      "published_at": "2026-12-14T08:40:01.104038+00:00",
-      "last_checked_at": "2026-12-14T08:40:01.104058+00:00",
+      "published_at": "2026-12-15T14:44:47.753561+00:00",
+      "last_checked_at": "2026-12-15T14:44:47.753577+00:00",
       "last_error": null,
       "token_slot": "token-2",
       "publish_mode": "publish-existing",
@@ -4100,10 +4100,10 @@
         "suspicious_reason": "Run web, multi-source, or last-30-days research through AIsa. Use when: the user needs search, synthesis, competitor scans, or trend discovery. Supports rese...",
         "pending": true,
         "warnings": [],
-        "checked_at": "2026-12-14T08:41:00.528112+00:00"
+        "checked_at": "2026-12-15T14:46:10.230599+00:00"
       },
-      "attempts": 175,
-      "last_attempt_at": "2026-12-14T08:40:01.104057+00:00",
+      "attempts": 176,
+      "last_attempt_at": "2026-12-15T14:44:47.753576+00:00",
       "owner_handle": "bibaofeng",
       "published_name": "aisa-tavily-search",
       "release_ref": "k97bd4twq3v3hqvyrz1rz0zat186bpr6"
@@ -4209,19 +4209,19 @@
       "version": "1.0.3",
       "path": "clawhub-plugin-release/plugins/aisa-tavily-search-plugin",
       "status": "published",
-      "published_at": "2026-12-14T08:40:54.364628+00:00",
-      "last_checked_at": "2026-12-14T08:40:54.364649+00:00",
+      "published_at": "2026-12-15T14:45:44.253025+00:00",
+      "last_checked_at": "2026-12-15T14:45:44.253044+00:00",
       "last_error": null,
       "token_slot": "token-2",
-      "publish_mode": "publish-existing",
+      "publish_mode": "published-fallback",
       "live_scan": {
         "key": "plugin:aisa-tavily-search-plugin",
         "kind": "plugin",
-        "name": "aisa-tavily-search-plugin",
+        "name": "aisa-tavily-search-aisa-api-plugin",
         "requested_name": "aisa-tavily-search-plugin",
         "version": "1.0.3",
-        "detail_url": "https://clawhub.ai/plugins/aisa-tavily-search-plugin",
-        "resolved_slug": "aisa-tavily-search-plugin",
+        "detail_url": "https://clawhub.ai/plugins/aisa-tavily-search-aisa-api-plugin",
+        "resolved_slug": "aisa-tavily-search-aisa-api-plugin",
         "page_found": false,
         "fetch_mode": "http",
         "scan_status": "unresolved",
@@ -4240,12 +4240,13 @@
         "warnings": [
           "HTTP 404 while fetching detail page. Render fallback failed: No module named 'playwright'"
         ],
-        "checked_at": "2026-12-14T08:40:58.777491+00:00"
+        "checked_at": "2026-12-15T14:46:08.463827+00:00"
       },
       "owner_handle": "bibaofeng",
-      "published_name": "aisa-tavily-search-plugin",
-      "attempts": 175,
-      "last_attempt_at": "2026-12-14T08:40:54.364648+00:00"
+      "published_name": "aisa-tavily-search-aisa-api-plugin",
+      "attempts": 176,
+      "last_attempt_at": "2026-12-15T14:45:44.253042+00:00",
+      "release_ref": null
     },
     "plugin:aisa-twitter-plugin": {
       "key": "plugin:aisa-twitter-plugin",
@@ -4752,10 +4753,10 @@
       "version": "1.0.3",
       "path": "clawhub-release/aisa-twitter-api-command-center",
       "status": "published",
-      "attempts": 177,
-      "published_at": "2026-12-14T08:40:06.383882+00:00",
-      "last_attempt_at": "2026-12-14T08:40:06.383901+00:00",
-      "last_checked_at": "2026-12-14T08:40:06.383902+00:00",
+      "attempts": 178,
+      "published_at": "2026-12-15T14:44:58.639062+00:00",
+      "last_attempt_at": "2026-12-15T14:44:58.639077+00:00",
+      "last_checked_at": "2026-12-15T14:44:58.639079+00:00",
       "last_error": null,
       "token_slot": "token-3",
       "release_ref": "k97f2echfgvrzyzvxs5k0h7bm186bj3z",
@@ -4784,7 +4785,7 @@
         "suspicious_reason": "The skill is a disclosed Twitter/X relay, but it needs review because its posting/OAuth client prints the AIsa API key and can upload caller-selected local media files.",
         "pending": false,
         "warnings": [],
-        "checked_at": "2026-12-14T08:41:02.192870+00:00"
+        "checked_at": "2026-12-15T14:46:12.142724+00:00"
       },
       "owner_handle": "aisadocs",
       "published_name": "aisa-twitter-api-command-center"
@@ -4922,22 +4923,22 @@
       "version": "1.0.3",
       "path": "clawhub-plugin-release/plugins/aisa-twitter-api-command-center-plugin",
       "status": "published",
-      "attempts": 177,
-      "published_at": "2026-12-14T08:39:39.805450+00:00",
-      "last_attempt_at": "2026-12-14T08:39:39.805470+00:00",
-      "last_checked_at": "2026-12-14T08:39:39.805471+00:00",
+      "attempts": 178,
+      "published_at": "2026-12-15T14:44:39.066322+00:00",
+      "last_attempt_at": "2026-12-15T14:44:39.066337+00:00",
+      "last_checked_at": "2026-12-15T14:44:39.066339+00:00",
       "last_error": null,
       "token_slot": "token-2",
-      "release_ref": "rd7fp8nvwfmtd4691sejp27ywx86bv79",
-      "publish_mode": "publish-existing",
+      "release_ref": null,
+      "publish_mode": "published-fallback",
       "live_scan": {
         "key": "plugin:aisa-twitter-api-command-center-plugin",
         "kind": "plugin",
-        "name": "aisa-twitter-api-command-center-aisa-api-plugin",
+        "name": "aisa-twitter-api-command-center-aisa-plugin",
         "requested_name": "aisa-twitter-api-command-center-plugin",
         "version": "1.0.3",
-        "detail_url": "https://clawhub.ai/plugins/aisa-twitter-api-command-center-aisa-api-plugin",
-        "resolved_slug": "aisa-twitter-api-command-center-aisa-api-plugin",
+        "detail_url": "https://clawhub.ai/plugins/aisa-twitter-api-command-center-aisa-plugin",
+        "resolved_slug": "aisa-twitter-api-command-center-aisa-plugin",
         "page_found": false,
         "fetch_mode": "http",
         "scan_status": "unresolved",
@@ -4956,10 +4957,10 @@
         "warnings": [
           "HTTP 404 while fetching detail page. Render fallback failed: No module named 'playwright'"
         ],
-        "checked_at": "2026-12-14T08:40:59.034263+00:00"
+        "checked_at": "2026-12-15T14:46:08.856517+00:00"
       },
       "owner_handle": "bibaofeng",
-      "published_name": "aisa-twitter-api-command-center-aisa-api-plugin"
+      "published_name": "aisa-twitter-api-command-center-aisa-plugin"
     },
     "plugin:aisa-twitter-research-engage-plugin": {
       "key": "plugin:aisa-twitter-research-engage-plugin",
@@ -5010,10 +5011,10 @@
       "version": "1.0.6",
       "path": "clawhub-release/aisa-twitter-research-engage-relay",
       "status": "published",
-      "attempts": 177,
-      "published_at": "2026-12-14T08:39:50.420033+00:00",
-      "last_attempt_at": "2026-12-14T08:39:50.420051+00:00",
-      "last_checked_at": "2026-12-14T08:39:50.420053+00:00",
+      "attempts": 178,
+      "published_at": "2026-12-15T14:45:56.644583+00:00",
+      "last_attempt_at": "2026-12-15T14:45:56.644596+00:00",
+      "last_checked_at": "2026-12-15T14:45:56.644598+00:00",
       "last_error": null,
       "token_slot": "token-2",
       "release_ref": "k977v9thzreannpde9dntq0nfd86b3zf",
@@ -5042,7 +5043,7 @@
         "suspicious_reason": "The skill is mostly coherent for Twitter/X research, posting, and engagement, but it exposes the AIsa API key in command output and can upload arbitrary readable local media paths through a third-party relay.",
         "pending": false,
         "warnings": [],
-        "checked_at": "2026-12-14T08:41:03.821417+00:00"
+        "checked_at": "2026-12-15T14:46:13.521201+00:00"
       },
       "owner_handle": "bibaofeng",
       "published_name": "aisa-twitter-research-engage-relay-aisa-api"
@@ -5054,22 +5055,22 @@
       "version": "1.0.6",
       "path": "clawhub-plugin-release/plugins/aisa-twitter-research-engage-relay-plugin",
       "status": "published",
-      "attempts": 177,
-      "published_at": "2026-12-14T08:40:58.187546+00:00",
-      "last_attempt_at": "2026-12-14T08:40:58.187566+00:00",
-      "last_checked_at": "2026-12-14T08:40:58.187567+00:00",
+      "attempts": 178,
+      "published_at": "2026-12-15T14:46:07.076256+00:00",
+      "last_attempt_at": "2026-12-15T14:46:07.076274+00:00",
+      "last_checked_at": "2026-12-15T14:46:07.076276+00:00",
       "last_error": null,
       "token_slot": "token-2",
-      "release_ref": "rd72dgrscqzcw06j2e2kvajfpx86am5n",
-      "publish_mode": "publish-existing",
+      "release_ref": null,
+      "publish_mode": "published-fallback",
       "live_scan": {
         "key": "plugin:aisa-twitter-research-engage-relay-plugin",
         "kind": "plugin",
-        "name": "aisa-twitter-research-engage-relay-aisa-api-plugin",
+        "name": "aisa-twitter-research-engage-relay-aisa-plugin",
         "requested_name": "aisa-twitter-research-engage-relay-plugin",
         "version": "1.0.6",
-        "detail_url": "https://clawhub.ai/plugins/aisa-twitter-research-engage-relay-aisa-api-plugin",
-        "resolved_slug": "aisa-twitter-research-engage-relay-aisa-api-plugin",
+        "detail_url": "https://clawhub.ai/plugins/aisa-twitter-research-engage-relay-aisa-plugin",
+        "resolved_slug": "aisa-twitter-research-engage-relay-aisa-plugin",
         "page_found": false,
         "fetch_mode": "http",
         "scan_status": "unresolved",
@@ -5088,10 +5089,10 @@
         "warnings": [
           "HTTP 404 while fetching detail page. Render fallback failed: No module named 'playwright'"
         ],
-        "checked_at": "2026-12-14T08:40:59.268371+00:00"
+        "checked_at": "2026-12-15T14:46:09.121699+00:00"
       },
       "owner_handle": "bibaofeng",
-      "published_name": "aisa-twitter-research-engage-relay-aisa-api-plugin"
+      "published_name": "aisa-twitter-research-engage-relay-aisa-plugin"
     },
     "skill:stock-dividend-aisa": {
       "key": "skill:stock-dividend-aisa",
@@ -5144,10 +5145,10 @@
       "version": "1.0.3",
       "path": "clawhub-release/twitter-post-aisa",
       "status": "published",
-      "attempts": 176,
-      "published_at": "2026-12-14T08:39:52.324178+00:00",
-      "last_attempt_at": "2026-12-14T08:39:52.324189+00:00",
-      "last_checked_at": "2026-12-14T08:39:52.324191+00:00",
+      "attempts": 177,
+      "published_at": "2026-12-15T14:44:49.894259+00:00",
+      "last_attempt_at": "2026-12-15T14:44:49.894274+00:00",
+      "last_checked_at": "2026-12-15T14:44:49.894276+00:00",
       "last_error": null,
       "token_slot": "token-3",
       "owner_handle": "aisadocs",
@@ -5178,7 +5179,7 @@
         "suspicious_reason": "The skill mostly matches its Twitter/X engagement purpose, but it exposes the full AISA API key in normal command output, which users should review before installing.",
         "pending": false,
         "warnings": [],
-        "checked_at": "2026-12-14T08:41:05.343350+00:00"
+        "checked_at": "2026-12-15T14:46:14.975594+00:00"
       }
     },
     "plugin:twitter-post-aisa-plugin": {
@@ -5188,24 +5189,24 @@
       "version": "1.0.3",
       "path": "clawhub-plugin-release/plugins/twitter-post-aisa-plugin",
       "status": "published",
-      "attempts": 175,
-      "published_at": "2026-12-14T08:40:13.887459+00:00",
-      "last_attempt_at": "2026-12-14T08:40:13.887477+00:00",
-      "last_checked_at": "2026-12-14T08:40:13.887479+00:00",
+      "attempts": 176,
+      "published_at": "2026-12-15T14:45:07.111316+00:00",
+      "last_attempt_at": "2026-12-15T14:45:07.111334+00:00",
+      "last_checked_at": "2026-12-15T14:45:07.111336+00:00",
       "last_error": null,
       "token_slot": "token-3",
       "owner_handle": "aisadocs",
-      "published_name": "twitter-post-aisa-plugin",
-      "release_ref": "rd78a8r18k7ec85pf7tjjh0ebd86b086",
-      "publish_mode": "publish-existing",
+      "published_name": "twitter-post-aisa-aisa-one-plugin",
+      "release_ref": null,
+      "publish_mode": "published-fallback",
       "live_scan": {
         "key": "plugin:twitter-post-aisa-plugin",
         "kind": "plugin",
-        "name": "twitter-post-aisa-plugin",
+        "name": "twitter-post-aisa-aisa-one-plugin",
         "requested_name": "twitter-post-aisa-plugin",
         "version": "1.0.3",
-        "detail_url": "https://clawhub.ai/plugins/twitter-post-aisa-plugin",
-        "resolved_slug": "twitter-post-aisa-plugin",
+        "detail_url": "https://clawhub.ai/plugins/twitter-post-aisa-aisa-one-plugin",
+        "resolved_slug": "twitter-post-aisa-aisa-one-plugin",
         "page_found": false,
         "fetch_mode": "http",
         "scan_status": "unresolved",
@@ -5224,7 +5225,7 @@
         "warnings": [
           "HTTP 404 while fetching detail page. Render fallback failed: No module named 'playwright'"
         ],
-        "checked_at": "2026-12-14T08:40:59.519089+00:00"
+        "checked_at": "2026-12-15T14:46:09.282839+00:00"
       }
     }
   }

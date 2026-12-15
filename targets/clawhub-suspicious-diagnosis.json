@@ -595,7 +595,7 @@
     {
       "key": "plugin:aisa-tavily-search-plugin",
       "kind": "plugin",
-      "name": "aisa-tavily-search-plugin",
+      "name": "aisa-tavily-search-aisa-api-plugin",
       "publisher_handle": null,
       "severity": "warning",
       "scan_status": "unresolved",
@@ -616,7 +616,7 @@
         "Keep pending, clean, and suspicious as separate states in automation.",
         "Retry live scan before treating the package as resolved."
       ],
-      "detail_url": "https://clawhub.ai/plugins/aisa-tavily-search-plugin",
+      "detail_url": "https://clawhub.ai/plugins/aisa-tavily-search-aisa-api-plugin",
       "local_path": "clawhub-plugin-release/plugins/aisa-tavily-search-plugin",
       "release_ref": null,
       "reason": null
@@ -624,7 +624,7 @@
     {
       "key": "plugin:aisa-twitter-api-command-center-plugin",
       "kind": "plugin",
-      "name": "aisa-twitter-api-command-center-aisa-api-plugin",
+      "name": "aisa-twitter-api-command-center-aisa-plugin",
       "publisher_handle": null,
       "severity": "warning",
       "scan_status": "unresolved",
@@ -645,15 +645,15 @@
         "Keep pending, clean, and suspicious as separate states in automation.",
         "Retry live scan before treating the package as resolved."
       ],
-      "detail_url": "https://clawhub.ai/plugins/aisa-twitter-api-command-center-aisa-api-plugin",
+      "detail_url": "https://clawhub.ai/plugins/aisa-twitter-api-command-center-aisa-plugin",
       "local_path": "clawhub-plugin-release/plugins/aisa-twitter-api-command-center-plugin",
-      "release_ref": "rd7fp8nvwfmtd4691sejp27ywx86bv79",
+      "release_ref": null,
       "reason": null
     },
     {
       "key": "plugin:aisa-twitter-research-engage-relay-plugin",
       "kind": "plugin",
-      "name": "aisa-twitter-research-engage-relay-aisa-api-plugin",
+      "name": "aisa-twitter-research-engage-relay-aisa-plugin",
       "publisher_handle": null,
       "severity": "warning",
       "scan_status": "unresolved",
@@ -674,9 +674,9 @@
         "Keep pending, clean, and suspicious as separate states in automation.",
         "Retry live scan before treating the package as resolved."
       ],
-      "detail_url": "https://clawhub.ai/plugins/aisa-twitter-research-engage-relay-aisa-api-plugin",
+      "detail_url": "https://clawhub.ai/plugins/aisa-twitter-research-engage-relay-aisa-plugin",
       "local_path": "clawhub-plugin-release/plugins/aisa-twitter-research-engage-relay-plugin",
-      "release_ref": "rd72dgrscqzcw06j2e2kvajfpx86am5n",
+      "release_ref": null,
       "reason": null
     },
     {
@@ -719,7 +719,7 @@
     {
       "key": "plugin:twitter-post-aisa-plugin",
       "kind": "plugin",
-      "name": "twitter-post-aisa-plugin",
+      "name": "twitter-post-aisa-aisa-one-plugin",
       "publisher_handle": null,
       "severity": "warning",
       "scan_status": "unresolved",
@@ -740,9 +740,9 @@
         "Keep pending, clean, and suspicious as separate states in automation.",
         "Retry live scan before treating the package as resolved."
       ],
-      "detail_url": "https://clawhub.ai/plugins/twitter-post-aisa-plugin",
+      "detail_url": "https://clawhub.ai/plugins/twitter-post-aisa-aisa-one-plugin",
       "local_path": "clawhub-plugin-release/plugins/twitter-post-aisa-plugin",
-      "release_ref": "rd78a8r18k7ec85pf7tjjh0ebd86b086",
+      "release_ref": null,
       "reason": null
     },
     {

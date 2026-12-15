@@ -28,7 +28,7 @@
       "code": 0,
       "status": "passed",
       "application_error": false,
-      "stdout_preview": "{\n  \"tweets\": [\n    {\n      \"type\": \"tweet\",\n      \"id\": \"2132394855095750681\",\n      \"url\": \"https://x.com/jing548799/status/2132394855095750681\",\n      \"twitterUrl\": \"https://twitter.com/jing548799/status/2132394855095750681\",\n      \"text\": \"OpenAI 说 GPT-6.3 Astra 的用量是早期 Astra 的 3 倍，这几天几份实测却给出了不一样的结果。\\n\\nSemiAnalysis 发实测，说确实是 3 倍：ChatGPT Pro 200 的月用量上限按 API 价格折算，从 6.2 Astra 时的 3,538 美元升到了 10,474",
+      "stdout_preview": "{\n  \"tweets\": [\n    {\n      \"type\": \"tweet\",\n      \"id\": \"2132849114463482138\",\n      \"url\": \"https://x.com/Minggwedd/status/2132849114463482138\",\n      \"twitterUrl\": \"https://twitter.com/Minggwedd/status/2132849114463482138\",\n      \"text\": \"说个冷知识，AI账单里最容易省的钱，藏在重复的提示词里。\\n\\n同一份10万token资料问10次，不缓存等于按100万token算钱。开了缓存，第一次写入贵一点，后面命中只收一成价，粗算总共只要约21.5万token的钱。\\n\\nAnthropic：写入1.25倍，命中0.1倍；OpenAI GPT-5也是0.1",
       "stderr_preview": ""
     },
     {
@@ -44,7 +44,7 @@
       "code": 0,
       "status": "passed",
       "application_error": false,
-      "stdout_preview": "{\n  \"search_metadata\": {\n    \"id\": \"search_1r3VbxvXpgtrnnwnWvB26gOP\",\n    \"status\": \"Success\",\n    \"created_at\": \"2026-12-14T08:39:04Z\",\n    \"request_time_taken\": 1.89,\n    \"parsing_time_taken\": 0.17,\n    \"total_time_taken\": 2.06,\n    \"request_url\": \"https://www.youtube.com/results?search_query=OpenAI&gl=US&hl=en\",\n    \"html_url\": \"https://www.searchapi.io/api/v1/searches/search_1r3VbxvXpgtrnnwnWv",
+      "stdout_preview": "{\n  \"search_metadata\": {\n    \"id\": \"search_M92XEY4l2JFo08GyKkQG3b0J\",\n    \"status\": \"Success\",\n    \"created_at\": \"2026-12-15T14:44:00Z\",\n    \"request_time_taken\": 0.94,\n    \"parsing_time_taken\": 0.06,\n    \"total_time_taken\": 1.0,\n    \"request_url\": \"https://www.youtube.com/results?search_query=OpenAI&gl=US&hl=en\",\n    \"html_url\": \"https://www.searchapi.io/api/v1/searches/search_M92XEY4l2JFo08GyKkQ",
       "stderr_preview": ""
     },
     {
@@ -62,7 +62,7 @@
       "code": 0,
       "status": "passed",
       "application_error": false,
-      "stdout_preview": "{\n  \"id\": \"dZKVblrxgA81agDo_fA16g\",\n  \"results\": [\n    {\n      \"title\": \"OpenAI launches self-serve ad platform\",\n      \"link\": \"https://www.youtube.com/watch?v=7aHBswpbOwk\",\n      \"snippet\": \"AI Top News explainer: OpenAI launches self-serve ad platform Source-backed explainer: what happened in the lead AI story ...\"\n    }\n  ]\n}\n",
+      "stdout_preview": "{\n  \"id\": \"jG6OS0Mqfu8Xl2MQULzG8Q\",\n  \"results\": [\n    {\n      \"title\": \"Altman, Anthropic, Open-Source LLMs, Myths, and Much More\",\n      \"link\": \"https://www.youtube.com/watch?v=ww30Niy_E_I\",\n      \"snippet\": \"Join Bret Kinsella and Eric Schwartz for two weeks of generative AI news updates. In this episode, we debunk myths like Sam Altman's $7T ...\"\n    }\n  ]\n}\n",
       "stderr_preview": ""
     },
     {
@@ -79,7 +79,7 @@
       "code": 0,
       "status": "passed",
       "application_error": false,
-      "stdout_preview": "{\n  \"success\": true,\n  \"data\": [\n    {\n      \"id\": \"559651\",\n      \"question\": \"Xi Jinping out before 2027?\",\n      \"conditionId\": \"0xa467b14d51f01b957109d9cbb1d6c124fab2a089d52ed8f471d23c2812e743b7\",\n      \"slug\": \"xi-jinping-out-before-2027\",\n      \"resolutionSource\": \"\",\n      \"endDate\": \"2027-01-01T04:59:00Z\",\n      \"liquidity\": \"492713.92711\",\n      \"startDate\": \"2025-07-03T20:37:00.228Z\",\n  ",
+      "stdout_preview": "{\n  \"success\": true,\n  \"data\": [\n    {\n      \"id\": \"559651\",\n      \"question\": \"Xi Jinping out before 2027?\",\n      \"conditionId\": \"0xa467b14d51f01b957109d9cbb1d6c124fab2a089d52ed8f471d23c2812e743b7\",\n      \"slug\": \"xi-jinping-out-before-2027\",\n      \"resolutionSource\": \"\",\n      \"endDate\": \"2027-01-01T04:59:00Z\",\n      \"liquidity\": \"491165.394654698\",\n      \"startDate\": \"2025-07-03T20:37:00.228Z\"",
       "stderr_preview": ""
     },
     {
@@ -141,7 +141,7 @@
       "code": 0,
       "status": "passed",
       "application_error": false,
-      "stdout_preview": "{\n  \"tweets\": [\n    {\n      \"type\": \"tweet\",\n      \"id\": \"2132394916831477984\",\n      \"url\": \"https://x.com/RFAChinese/status/2132394916831477984\",\n      \"twitterUrl\": \"https://twitter.com/RFAChinese/status/2132394916831477984\",\n      \"text\": \"Anthropic和OpenAI的披露仅在几十人的小范围内分享，却迅速促使各科技公司和政府机构着手紧急加固基础安全系统。这还加剧了美国与中国争夺人工智能优势的激烈竞赛，并重新点燃了一场长达数十年的争论：情报机构——尤其是国家安全局(NSA)——是否应当对加密技术的发展施加控制。\\n https://t.co/7",
+      "stdout_preview": "{\n  \"tweets\": [\n    {\n      \"type\": \"tweet\",\n      \"id\": \"2132849136378724406\",\n      \"url\": \"https://x.com/deeplinkc/status/2132849136378724406\",\n      \"twitterUrl\": \"https://twitter.com/deeplinkc/status/2132849136378724406\",\n      \"text\": \"@Mr_Salio But why isn’t it credited to OpenAI or Astra?\",\n      \"source\": \"\",\n      \"retweetCount\": 0,\n      \"replyCount\": 0,\n      \"likeCount\": 0,\n      \"quo",
       "stderr_preview": ""
     },
     {
@@ -159,7 +159,7 @@
       "code": 0,
       "status": "passed",
       "application_error": false,
-      "stdout_preview": "{\n  \"search_metadata\": {\n    \"id\": \"search_MG6OPWeEVjFdPPlEl4jR8w7N\",\n    \"status\": \"Success\",\n    \"created_at\": \"2026-12-14T08:39:13Z\",\n    \"request_time_taken\": 1.41,\n    \"parsing_time_taken\": 0.05,\n    \"total_time_taken\": 1.46,\n    \"request_url\": \"https://www.youtube.com/results?search_query=OpenAI&gl=US&hl=en\",\n    \"html_url\": \"https://www.searchapi.io/api/v1/searches/search_MG6OPWeEVjFdPPlEl4",
+      "stdout_preview": "{\n  \"search_metadata\": {\n    \"id\": \"search_DWmO1QkoEbuVB5Wx04J2r8Ga\",\n    \"status\": \"Success\",\n    \"created_at\": \"2026-12-15T14:44:10Z\",\n    \"request_time_taken\": 2.23,\n    \"parsing_time_taken\": 0.05,\n    \"total_time_taken\": 2.28,\n    \"request_url\": \"https://www.youtube.com/results?search_query=OpenAI&gl=US&hl=en\",\n    \"html_url\": \"https://www.searchapi.io/api/v1/searches/search_DWmO1QkoEbuVB5Wx04",
       "stderr_preview": ""
     },
     {
@@ -179,7 +179,7 @@
       "code": 0,
       "status": "passed",
       "application_error": false,
-      "stdout_preview": "{\n  \"id\": \"uc4_shLwGWLUEawnSO-UtA\",\n  \"results\": [\n    {\n      \"title\": \"OpenAI launches self-serve ad platform\",\n      \"link\": \"https://www.youtube.com/watch?v=7aHBswpbOwk\",\n      \"snippet\": \"AI Top News explainer: OpenAI launches self-serve ad platform Source-backed explainer: what happened in the lead AI story ...\"\n    }\n  ]\n}\n",
+      "stdout_preview": "{\n  \"id\": \"u98fRyJFb6rmiGalQv25pA\",\n  \"results\": [\n    {\n      \"title\": \"Altman, Anthropic, Open-Source LLMs, Myths, and Much More\",\n      \"link\": \"https://www.youtube.com/watch?v=ww30Niy_E_I\",\n      \"snippet\": \"Join Bret Kinsella and Eric Schwartz for two weeks of generative AI news updates. In this episode, we debunk myths like Sam Altman's $7T ...\"\n    }\n  ]\n}\n",
       "stderr_preview": ""
     },
     {
@@ -198,7 +198,7 @@
       "code": 0,
       "status": "passed",
       "application_error": false,
-      "stdout_preview": "{\n  \"success\": true,\n  \"data\": [\n    {\n      \"id\": \"559651\",\n      \"question\": \"Xi Jinping out before 2027?\",\n      \"conditionId\": \"0xa467b14d51f01b957109d9cbb1d6c124fab2a089d52ed8f471d23c2812e743b7\",\n      \"slug\": \"xi-jinping-out-before-2027\",\n      \"resolutionSource\": \"\",\n      \"endDate\": \"2027-01-01T04:59:00Z\",\n      \"liquidity\": \"492713.92711\",\n      \"startDate\": \"2025-07-03T20:37:00.228Z\",\n  ",
+      "stdout_preview": "{\n  \"success\": true,\n  \"data\": [\n    {\n      \"id\": \"559651\",\n      \"question\": \"Xi Jinping out before 2027?\",\n      \"conditionId\": \"0xa467b14d51f01b957109d9cbb1d6c124fab2a089d52ed8f471d23c2812e743b7\",\n      \"slug\": \"xi-jinping-out-before-2027\",\n      \"resolutionSource\": \"\",\n      \"endDate\": \"2027-01-01T04:59:00Z\",\n      \"liquidity\": \"491165.394654698\",\n      \"startDate\": \"2025-07-03T20:37:00.228Z\"",
       "stderr_preview": ""
     },
     {
@@ -246,7 +246,7 @@
       "code": 0,
       "status": "passed",
       "application_error": false,
-      "stdout_preview": "{\n  \"tweets\": [\n    {\n      \"type\": \"tweet\",\n      \"id\": \"2132394916831477984\",\n      \"url\": \"https://x.com/RFAChinese/status/2132394916831477984\",\n      \"twitterUrl\": \"https://twitter.com/RFAChinese/status/2132394916831477984\",\n      \"text\": \"Anthropic和OpenAI的披露仅在几十人的小范围内分享，却迅速促使各科技公司和政府机构着手紧急加固基础安全系统。这还加剧了美国与中国争夺人工智能优势的激烈竞赛，并重新点燃了一场长达数十年的争论：情报机构——尤其是国家安全局(NSA)——是否应当对加密技术的发展施加控制。\\n https://t.co/7",
+      "stdout_preview": "{\n  \"tweets\": [\n    {\n      \"type\": \"tweet\",\n      \"id\": \"2132849212207555004\",\n      \"url\": \"https://x.com/AshExplained/status/2132849212207555004\",\n      \"twitterUrl\": \"https://twitter.com/AshExplained/status/2132849212207555004\",\n      \"text\": \"@ayaboch I imagine openAI and Anthropic offices like this\",\n      \"source\": \"\",\n      \"retweetCount\": 0,\n      \"replyCount\": 0,\n      \"likeCount\": 0,\n  ",
       "stderr_preview": ""
     },
     {
@@ -262,7 +262,7 @@
       "code": 0,
       "status": "passed",
       "application_error": false,
-      "stdout_preview": "{\n  \"search_metadata\": {\n    \"id\": \"search_1g3L6weL3bSJww8XmkpaP2rB\",\n    \"status\": \"Success\",\n    \"created_at\": \"2026-12-14T08:39:22Z\",\n    \"request_time_taken\": 1.68,\n    \"parsing_time_taken\": 0.12,\n    \"total_time_taken\": 1.8,\n    \"request_url\": \"https://www.youtube.com/results?search_query=OpenAI&gl=US&hl=en\",\n    \"html_url\": \"https://www.searchapi.io/api/v1/searches/search_1g3L6weL3bSJww8Xmkp",
+      "stdout_preview": "{\n  \"search_metadata\": {\n    \"id\": \"search_MG6OPWeEVjFdJVJNV4jR8w7N\",\n    \"status\": \"Success\",\n    \"created_at\": \"2026-12-15T14:44:18Z\",\n    \"request_time_taken\": 2.87,\n    \"parsing_time_taken\": 0.04,\n    \"total_time_taken\": 2.92,\n    \"request_url\": \"https://www.youtube.com/results?search_query=OpenAI&gl=US&hl=en\",\n    \"html_url\": \"https://www.searchapi.io/api/v1/searches/search_MG6OPWeEVjFdJVJNV4",
       "stderr_preview": ""
     },
     {
@@ -280,7 +280,7 @@
       "code": 0,
       "status": "passed",
       "application_error": false,
-      "stdout_preview": "{\n  \"id\": \"PFIQbp9lA5MBoGkqJELA4g\",\n  \"results\": [\n    {\n      \"title\": \"OpenAI launches self-serve ad platform\",\n      \"link\": \"https://www.youtube.com/watch?v=7aHBswpbOwk\",\n      \"snippet\": \"AI Top News explainer: OpenAI launches self-serve ad platform Source-backed explainer: what happened in the lead AI story ...\"\n    }\n  ]\n}\n",
+      "stdout_preview": "{\n  \"id\": \"LOpgMJZE-xdawZc2h5kA1w\",\n  \"results\": [\n    {\n      \"title\": \"Altman, Anthropic, Open-Source LLMs, Myths, and Much More\",\n      \"link\": \"https://www.youtube.com/watch?v=ww30Niy_E_I\",\n      \"snippet\": \"Join Bret Kinsella and Eric Schwartz for two weeks of generative AI news updates. In this episode, we debunk myths like Sam Altman's $7T ...\"\n    }\n  ]\n}\n",
       "stderr_preview": ""
     },
     {
@@ -297,7 +297,7 @@
       "code": 0,
       "status": "passed",
       "application_error": false,
-      "stdout_preview": "{\n  \"success\": true,\n  \"data\": [\n    {\n      \"id\": \"559651\",\n      \"question\": \"Xi Jinping out before 2027?\",\n      \"conditionId\": \"0xa467b14d51f01b957109d9cbb1d6c124fab2a089d52ed8f471d23c2812e743b7\",\n      \"slug\": \"xi-jinping-out-before-2027\",\n      \"resolutionSource\": \"\",\n      \"endDate\": \"2027-01-01T04:59:00Z\",\n      \"liquidity\": \"492713.92711\",\n      \"startDate\": \"2025-07-03T20:37:00.228Z\",\n  ",
+      "stdout_preview": "{\n  \"success\": true,\n  \"data\": [\n    {\n      \"id\": \"559651\",\n      \"question\": \"Xi Jinping out before 2027?\",\n      \"conditionId\": \"0xa467b14d51f01b957109d9cbb1d6c124fab2a089d52ed8f471d23c2812e743b7\",\n      \"slug\": \"xi-jinping-out-before-2027\",\n      \"resolutionSource\": \"\",\n      \"endDate\": \"2027-01-01T04:59:00Z\",\n      \"liquidity\": \"491165.394654698\",\n      \"startDate\": \"2025-07-03T20:37:00.228Z\"",
       "stderr_preview": ""
     },
     {
