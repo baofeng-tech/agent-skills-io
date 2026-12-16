@@ -618,7 +618,7 @@
       ],
       "detail_url": "https://clawhub.ai/plugins/aisa-tavily-search-aisa-api-plugin",
       "local_path": "clawhub-plugin-release/plugins/aisa-tavily-search-plugin",
-      "release_ref": null,
+      "release_ref": "rd766wt4tqtwgb0pm9h60vvdph8m51p9",
       "reason": null
     },
     {
@@ -647,7 +647,7 @@
       ],
       "detail_url": "https://clawhub.ai/plugins/aisa-twitter-api-command-center-aisa-plugin",
       "local_path": "clawhub-plugin-release/plugins/aisa-twitter-api-command-center-plugin",
-      "release_ref": null,
+      "release_ref": "rd7fyamyzta98fxz9x3t9pe76s8m57vd",
       "reason": null
     },
     {
@@ -676,7 +676,7 @@
       ],
       "detail_url": "https://clawhub.ai/plugins/aisa-twitter-research-engage-relay-aisa-plugin",
       "local_path": "clawhub-plugin-release/plugins/aisa-twitter-research-engage-relay-plugin",
-      "release_ref": null,
+      "release_ref": "rd79x43h6sm9rmggrab99an5fx8m56b1",
       "reason": null
     },
     {
@@ -742,7 +742,7 @@
       ],
       "detail_url": "https://clawhub.ai/plugins/twitter-post-aisa-aisa-one-plugin",
       "local_path": "clawhub-plugin-release/plugins/twitter-post-aisa-plugin",
-      "release_ref": null,
+      "release_ref": "rd762jrswhky4kcmq6wy3vtnnx8m5f8r",
       "reason": null
     },
     {
