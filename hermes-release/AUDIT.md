@@ -29,7 +29,7 @@
 
 - Category: `communication`
 - Path: `hermes-release/communication/aisa-twitter-api`
-- Description: Twitter/X research, monitoring, watchlists, and OAuth-approved posting through AIsa. Use when: the user needs one flagship Twitter skill for search, trend tracking, competitor monitoring, timeline analysis, watchlist review, or approved posting through the relay without sharing passwords. Supports relay-based reads, watchlists, search, and OAuth-gated text or media posting through https://api.aisa.one.
+- Description: Twitter/X research, monitoring, watchlists, timeline review, and OAuth-approved posting through AIsa. Use when: the user needs one flagship Twitter skill for search, trend tracking, competitor monitoring, watchlist review, or approved posting through the relay without sharing passwords. Supports relay-based reads, OAuth-gated text or media posting, and external writes through https://api.aisa.one.
 - Change: disabled browser auto-open in scripts/twitter_oauth_client.py
 - Change: removed non-runtime documentation directories from the Hermes release bundle
 - Change: patched Hermes runtime auth and storage defaults in scripts/twitter_oauth_client.py

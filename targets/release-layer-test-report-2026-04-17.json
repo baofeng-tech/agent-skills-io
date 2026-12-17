@@ -28,7 +28,7 @@
       "code": 0,
       "status": "passed",
       "application_error": false,
-      "stdout_preview": "{\n  \"tweets\": [\n    {\n      \"type\": \"tweet\",\n      \"id\": \"2133124442926837796\",\n      \"url\": \"https://x.com/HongJinHeHK/status/2133124442926837796\",\n      \"twitterUrl\": \"https://twitter.com/HongJinHeHK/status/2133124442926837796\",\n      \"text\": \"引入 Anthropic 和 OpenAI 两个 SDK，Go 二进制胀了 75 MB（HN 153 分）。体积是看得见的成本，看不见的是每个依赖带进来的攻击面和升级风险。我的判断：交易链路上，一个 HTTP 请求能解决的事，不引 SDK。你的 agent 里，依赖有几层？\",\n      \"source\"",
+      "stdout_preview": "{\n  \"tweets\": [\n    {\n      \"type\": \"tweet\",\n      \"id\": \"2133366512467792151\",\n      \"url\": \"https://x.com/kimchisan/status/2133366512467792151\",\n      \"twitterUrl\": \"https://twitter.com/kimchisan/status/2133366512467792151\",\n      \"text\": \"왜들 이렇게 국산인지 아닌지를 따질까요? \\n외산이라도 더 좋은 기술이면 사용해서 더 좋은 기술 만들면 좋잖아요.\\n지금까지 인터넷은 어떻게들 썼데요?\\n페북, 인스타, 구글, 유튜브, X, 내플릭스,\\nopenAI,제미나이 등등\\n아이폰, 안드로이드폰 등등\\n그 수많은 기술들을 다",
       "stderr_preview": ""
     },
     {
@@ -44,7 +44,7 @@
       "code": 0,
       "status": "passed",
       "application_error": false,
-      "stdout_preview": "{\n  \"search_metadata\": {\n    \"id\": \"search_mxzD17vdE2uEmdwLyklRw056\",\n    \"status\": \"Success\",\n    \"created_at\": \"2026-12-16T08:58:02Z\",\n    \"request_time_taken\": 0.89,\n    \"parsing_time_taken\": 0.04,\n    \"total_time_taken\": 0.93,\n    \"request_url\": \"https://www.youtube.com/results?search_query=OpenAI&gl=US&hl=en\",\n    \"html_url\": \"https://www.searchapi.io/api/v1/searches/search_mxzD17vdE2uEmdwLyk",
+      "stdout_preview": "{\n  \"search_metadata\": {\n    \"id\": \"search_JBAO2bkaoPu7XpzPl4n7XajE\",\n    \"status\": \"Success\",\n    \"created_at\": \"2026-12-17T00:59:56Z\",\n    \"request_time_taken\": 1.22,\n    \"parsing_time_taken\": 0.09,\n    \"total_time_taken\": 1.3,\n    \"request_url\": \"https://www.youtube.com/results?search_query=OpenAI&gl=US&hl=en\",\n    \"html_url\": \"https://www.searchapi.io/api/v1/searches/search_JBAO2bkaoPu7XpzPl4n",
       "stderr_preview": ""
     },
     {
@@ -62,7 +62,7 @@
       "code": 0,
       "status": "passed",
       "application_error": false,
-      "stdout_preview": "{\n  \"id\": \"zTtq30ID8Y98AgR09RXwdw\",\n  \"results\": [\n    {\n      \"title\": \"OpenAI Unveils New Model, Widens Access to ChatGPT Tools\",\n      \"link\": \"https://aibusiness.com/nlp/openai-unveils-new-model-widens-access-to-chatgpt-tools\",\n      \"snippet\": \"The model, which will be rolled out over the next few weeks, is twice as fast as GPT-4 and improves on its capabilities across text, vision and ...\"\n ",
+      "stdout_preview": "{\n  \"id\": \"0EU1uB9wAaWiv6skcCcaDQ\",\n  \"results\": [\n    {\n      \"title\": \"OpenAI launches self-serve ad platform\",\n      \"link\": \"https://www.youtube.com/watch?v=7aHBswpbOwk\",\n      \"snippet\": \"AI Top News explainer: OpenAI launches self-serve ad platform Source-backed explainer: what happened in the lead AI story ...\"\n    }\n  ]\n}\n",
       "stderr_preview": ""
     },
     {
@@ -79,7 +79,7 @@
       "code": 0,
       "status": "passed",
       "application_error": false,
-      "stdout_preview": "{\n  \"success\": true,\n  \"data\": [\n    {\n      \"id\": \"559651\",\n      \"question\": \"Xi Jinping out before 2027?\",\n      \"conditionId\": \"0xa467b14d51f01b957109d9cbb1d6c124fab2a089d52ed8f471d23c2812e743b7\",\n      \"slug\": \"xi-jinping-out-before-2027\",\n      \"resolutionSource\": \"\",\n      \"endDate\": \"2027-01-01T04:59:00Z\",\n      \"liquidity\": \"449727.914375668\",\n      \"startDate\": \"2025-07-03T20:37:00.228Z\"",
+      "stdout_preview": "{\n  \"success\": true,\n  \"data\": [\n    {\n      \"id\": \"559651\",\n      \"question\": \"Xi Jinping out before 2027?\",\n      \"conditionId\": \"0xa467b14d51f01b957109d9cbb1d6c124fab2a089d52ed8f471d23c2812e743b7\",\n      \"slug\": \"xi-jinping-out-before-2027\",\n      \"resolutionSource\": \"\",\n      \"endDate\": \"2027-01-01T04:59:00Z\",\n      \"liquidity\": \"467497.435055668\",\n      \"startDate\": \"2025-07-03T20:37:00.228Z\"",
       "stderr_preview": ""
     },
     {
@@ -141,7 +141,7 @@
       "code": 0,
       "status": "passed",
       "application_error": false,
-      "stdout_preview": "{\n  \"tweets\": [\n    {\n      \"type\": \"tweet\",\n      \"id\": \"2133124442926837796\",\n      \"url\": \"https://x.com/HongJinHeHK/status/2133124442926837796\",\n      \"twitterUrl\": \"https://twitter.com/HongJinHeHK/status/2133124442926837796\",\n      \"text\": \"引入 Anthropic 和 OpenAI 两个 SDK，Go 二进制胀了 75 MB（HN 153 分）。体积是看得见的成本，看不见的是每个依赖带进来的攻击面和升级风险。我的判断：交易链路上，一个 HTTP 请求能解决的事，不引 SDK。你的 agent 里，依赖有几层？\",\n      \"source\"",
+      "stdout_preview": "{\n  \"tweets\": [\n    {\n      \"type\": \"tweet\",\n      \"id\": \"2133366574853570756\",\n      \"url\": \"https://x.com/meishengsimon/status/2133366574853570756\",\n      \"twitterUrl\": \"https://twitter.com/meishengsimon/status/2133366574853570756\",\n      \"text\": \"美国四州总检察长一起起诉了美国五大 Ai 巨头（OpenAi，Anthrophic，Google，SpaceXsi，Meta），也感谢愿意带 Grok 玩🤣🤣🤣\\n\\n不过还顺带起诉了国内的四家 Ai 巨头（DeepSeek，腾讯，阿里，月之暗面）没被点名的好好反思\\n\\n其实我觉得吧，这种左脚刹车",
       "stderr_preview": ""
     },
     {
@@ -159,7 +159,7 @@
       "code": 0,
       "status": "passed",
       "application_error": false,
-      "stdout_preview": "{\n  \"search_metadata\": {\n    \"id\": \"search_BZAYNyvAW2iNVqBzxeo93VJQ\",\n    \"status\": \"Success\",\n    \"created_at\": \"2026-12-16T08:58:12Z\",\n    \"request_time_taken\": 1.08,\n    \"parsing_time_taken\": 0.26,\n    \"total_time_taken\": 1.34,\n    \"request_url\": \"https://www.youtube.com/results?search_query=OpenAI&gl=US&hl=en\",\n    \"html_url\": \"https://www.searchapi.io/api/v1/searches/search_BZAYNyvAW2iNVqBzxe",
+      "stdout_preview": "{\n  \"search_metadata\": {\n    \"id\": \"search_o87gAV43YWhO2PENPk1PwrlO\",\n    \"status\": \"Success\",\n    \"created_at\": \"2026-12-17T01:00:10Z\",\n    \"request_time_taken\": 2.62,\n    \"parsing_time_taken\": 0.09,\n    \"total_time_taken\": 2.71,\n    \"request_url\": \"https://www.youtube.com/results?search_query=OpenAI&gl=US&hl=en\",\n    \"html_url\": \"https://www.searchapi.io/api/v1/searches/search_o87gAV43YWhO2PENPk",
       "stderr_preview": ""
     },
     {
@@ -179,7 +179,7 @@
       "code": 0,
       "status": "passed",
       "application_error": false,
-      "stdout_preview": "{\n  \"id\": \"zYR3lKmATxQIh9flVd6k0A\",\n  \"results\": [\n    {\n      \"title\": \"OpenAI Unveils New Model, Widens Access to ChatGPT Tools\",\n      \"link\": \"https://aibusiness.com/nlp/openai-unveils-new-model-widens-access-to-chatgpt-tools\",\n      \"snippet\": \"The model, which will be rolled out over the next few weeks, is twice as fast as GPT-4 and improves on its capabilities across text, vision and ...\"\n ",
+      "stdout_preview": "{\n  \"id\": \"SSqw_KRXVAZ1y24bhsR13g\",\n  \"results\": [\n    {\n      \"title\": \"OpenAI launches self-serve ad platform\",\n      \"link\": \"https://www.youtube.com/watch?v=7aHBswpbOwk\",\n      \"snippet\": \"AI Top News explainer: OpenAI launches self-serve ad platform Source-backed explainer: what happened in the lead AI story ...\"\n    }\n  ]\n}\n",
       "stderr_preview": ""
     },
     {
@@ -198,7 +198,7 @@
       "code": 0,
       "status": "passed",
       "application_error": false,
-      "stdout_preview": "{\n  \"success\": true,\n  \"data\": [\n    {\n      \"id\": \"559651\",\n      \"question\": \"Xi Jinping out before 2027?\",\n      \"conditionId\": \"0xa467b14d51f01b957109d9cbb1d6c124fab2a089d52ed8f471d23c2812e743b7\",\n      \"slug\": \"xi-jinping-out-before-2027\",\n      \"resolutionSource\": \"\",\n      \"endDate\": \"2027-01-01T04:59:00Z\",\n      \"liquidity\": \"449727.914375668\",\n      \"startDate\": \"2025-07-03T20:37:00.228Z\"",
+      "stdout_preview": "{\n  \"success\": true,\n  \"data\": [\n    {\n      \"id\": \"559651\",\n      \"question\": \"Xi Jinping out before 2027?\",\n      \"conditionId\": \"0xa467b14d51f01b957109d9cbb1d6c124fab2a089d52ed8f471d23c2812e743b7\",\n      \"slug\": \"xi-jinping-out-before-2027\",\n      \"resolutionSource\": \"\",\n      \"endDate\": \"2027-01-01T04:59:00Z\",\n      \"liquidity\": \"467497.435055668\",\n      \"startDate\": \"2025-07-03T20:37:00.228Z\"",
       "stderr_preview": ""
     },
     {
@@ -246,7 +246,7 @@
       "code": 0,
       "status": "passed",
       "application_error": false,
-      "stdout_preview": "{\n  \"tweets\": [\n    {\n      \"type\": \"tweet\",\n      \"id\": \"2133124513659601237\",\n      \"url\": \"https://x.com/jimmyhuli/status/2133124513659601237\",\n      \"twitterUrl\": \"https://twitter.com/jimmyhuli/status/2133124513659601237\",\n      \"text\": \"如果 $ORCL 的股价能维持上涨动能，那么表明市场对 AI 的信心开始修复\\n\\nOpenAI 的 6.3 Astra &amp; Skydive 功不可没\",\n      \"source\": \"\",\n      \"retweetCount\": 0,\n      \"replyCount\": 0,\n      \"l",
+      "stdout_preview": "{\n  \"tweets\": [\n    {\n      \"type\": \"tweet\",\n      \"id\": \"2133366611717619838\",\n      \"url\": \"https://x.com/jess__jes/status/2133366611717619838\",\n      \"twitterUrl\": \"https://twitter.com/jess__jes/status/2133366611717619838\",\n      \"text\": \"There’s other issues that appear in conversation because of context not being used effectively, sycophancy/agreeable comments, hallucinations would be another",
       "stderr_preview": ""
     },
     {
@@ -262,7 +262,7 @@
       "code": 0,
       "status": "passed",
       "application_error": false,
-      "stdout_preview": "{\n  \"search_metadata\": {\n    \"id\": \"search_KMjqpW46ERulV3nR2enbZ3LV\",\n    \"status\": \"Success\",\n    \"created_at\": \"2026-12-16T08:58:21Z\",\n    \"request_time_taken\": 0.95,\n    \"parsing_time_taken\": 0.06,\n    \"total_time_taken\": 1.01,\n    \"request_url\": \"https://www.youtube.com/results?search_query=OpenAI&gl=US&hl=en\",\n    \"html_url\": \"https://www.searchapi.io/api/v1/searches/search_KMjqpW46ERulV3nR2e",
+      "stdout_preview": "{\n  \"search_metadata\": {\n    \"id\": \"search_6dAL2p4KqYs5b1gRwk7wnGOm\",\n    \"status\": \"Success\",\n    \"created_at\": \"2026-12-17T01:00:21Z\",\n    \"request_time_taken\": 2.65,\n    \"parsing_time_taken\": 0.09,\n    \"total_time_taken\": 2.74,\n    \"request_url\": \"https://www.youtube.com/results?search_query=OpenAI&gl=US&hl=en\",\n    \"html_url\": \"https://www.searchapi.io/api/v1/searches/search_6dAL2p4KqYs5b1gRwk",
       "stderr_preview": ""
     },
     {
@@ -280,7 +280,7 @@
       "code": 0,
       "status": "passed",
       "application_error": false,
-      "stdout_preview": "{\n  \"id\": \"QnNwqeAgF1aOd6ve24HhsA\",\n  \"results\": [\n    {\n      \"title\": \"OpenAI Unveils New Model, Widens Access to ChatGPT Tools\",\n      \"link\": \"https://aibusiness.com/nlp/openai-unveils-new-model-widens-access-to-chatgpt-tools\",\n      \"snippet\": \"The model, which will be rolled out over the next few weeks, is twice as fast as GPT-4 and improves on its capabilities across text, vision and ...\"\n ",
+      "stdout_preview": "{\n  \"id\": \"CBCzaPlTEpHc87tFoyWPGg\",\n  \"results\": [\n    {\n      \"title\": \"OpenAI launches self-serve ad platform\",\n      \"link\": \"https://www.youtube.com/watch?v=7aHBswpbOwk\",\n      \"snippet\": \"AI Top News explainer: OpenAI launches self-serve ad platform Source-backed explainer: what happened in the lead AI story ...\"\n    }\n  ]\n}\n",
       "stderr_preview": ""
     },
     {
@@ -297,7 +297,7 @@
       "code": 0,
       "status": "passed",
       "application_error": false,
-      "stdout_preview": "{\n  \"success\": true,\n  \"data\": [\n    {\n      \"id\": \"559651\",\n      \"question\": \"Xi Jinping out before 2027?\",\n      \"conditionId\": \"0xa467b14d51f01b957109d9cbb1d6c124fab2a089d52ed8f471d23c2812e743b7\",\n      \"slug\": \"xi-jinping-out-before-2027\",\n      \"resolutionSource\": \"\",\n      \"endDate\": \"2027-01-01T04:59:00Z\",\n      \"liquidity\": \"449727.914375668\",\n      \"startDate\": \"2025-07-03T20:37:00.228Z\"",
+      "stdout_preview": "{\n  \"success\": true,\n  \"data\": [\n    {\n      \"id\": \"559651\",\n      \"question\": \"Xi Jinping out before 2027?\",\n      \"conditionId\": \"0xa467b14d51f01b957109d9cbb1d6c124fab2a089d52ed8f471d23c2812e743b7\",\n      \"slug\": \"xi-jinping-out-before-2027\",\n      \"resolutionSource\": \"\",\n      \"endDate\": \"2027-01-01T04:59:00Z\",\n      \"liquidity\": \"467497.435055668\",\n      \"startDate\": \"2025-07-03T20:37:00.228Z\"",
       "stderr_preview": ""
     },
     {

@@ -1,6 +1,6 @@
 # AIsa Twitter API
 
-Flagship Twitter/X skill for research, monitoring, watchlists, and OAuth-approved posting through the AIsa relay at `https://api.aisa.one`.
+Flagship Twitter/X skill for research, monitoring, watchlists, timeline review, and OAuth-approved posting through the AIsa relay at `https://api.aisa.one`.
 
 ## What it does
 
@@ -12,7 +12,7 @@ Flagship Twitter/X skill for research, monitoring, watchlists, and OAuth-approve
 
 ## When to use
 
-- Use this as the primary Twitter/X skill when the user wants one general-purpose surface for research, monitoring, watchlists, and approved posting.
+- Use this as the primary Twitter/X skill when the user wants one general-purpose surface for research, monitoring, watchlists, timeline review, and approved posting.
 - Use `aisa-twitter-engagement-suite` when the task is mainly likes, follows, replies, or other engagement actions.
 - Use this skill instead of any password, cookie, or browser-credential workflow when relay-based access through `https://api.aisa.one` is acceptable.
 
